@@ -4,22 +4,34 @@ Always prefix directive with "tr", eg. [`/public/modules/users/directives/tr-ava
 
 ## trAvatar
 User's avatar. Links to user's profile.
+
 Usage:
-`<div tr-avatar data-username="username"></div>`
+```html
+<div tr-avatar data-username="username"></div>
+```
 
 ## trUserBadge
 Badge with username and avatar. Links to user's profile.
 Pass user object for it.
+
 Usage:
-`<div tr-user-badge data-user="user"></div>`
+```html
+<div tr-user-badge data-user="user"></div>
+```
 
 ## trMonkeybox
 A big panel with username, avatar and other info about user. Links to user's profile.
 Pass user object for it.
+
 Usage:
-`<div tr-monkeybox data-user="user"></div>`
+```html
+<div tr-monkeybox data-user="user"></div>
+```
 
 ## trLocation
 Location input with suggestions.
+
 Usage:
-`<div tr-location data-location="model"></div>`
+```html
+<div tr-location data-location="model"></div>
+```
