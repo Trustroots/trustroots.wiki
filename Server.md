@@ -8,13 +8,7 @@ File `/etc/nginx/conf.d/trustroots.org.conf`:
 ```
 server {
     listen       80;
-    server_name  trustroots.org;
-    return       301 https://www.trustroots.org$request_uri;
-}
-
-server {
-    listen       80;
-    server_name  www.trustroots.org;
+    server_name  trustroots.org www.example.org;
     return       301 https://www.trustroots.org$request_uri;
 }
 
