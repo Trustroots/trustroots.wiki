@@ -49,8 +49,10 @@ server {
 # Cron
 `sudo crontab -e`
 
-DB backups:
-`@daily /srv/trustroots/scripts/backup-db.sh`
+Add [DB backup script](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) to cronjobs:
+```
+@daily /srv/trustroots/scripts/backup-db.sh
+```
 
 # Backups
 `/srv/backups/`
