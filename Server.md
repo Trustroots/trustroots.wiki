@@ -45,3 +45,12 @@ server {
     }
 }
 ```
+
+# Cron
+`sudo crontab -e`
+
+DB backups:
+`@daily /srv/trustroots/scripts/backup-db.sh`
+
+# Backups
+`/srv/backups/`
