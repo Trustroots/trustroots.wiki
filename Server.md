@@ -39,7 +39,7 @@ server {
     passenger_enabled on;
     passenger_app_type node;
     passenger_startup_file server.js;
-    passenger_user simison;
+    passenger_user trustroots;
     passenger_app_env production;
     passenger_set_cgi_param _PASSENGER_NODE_CONTROL_SERVER 1;
 
