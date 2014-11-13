@@ -1,43 +1,79 @@
 # Nginx
 
 * Redirect port 80 to 443.
-* Proxy traffic to port 3000 (NodeJS app)
+* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/)
 
-File `/etc/nginx/conf.d/trustroots.org.conf`:
+File `/etc/nginx/sites-enabled/trustroots_org.conf`:
 
 ```
+# TRUSTROOTS.ORG
+#
+# Following tips from:
+# http://mozilla.github.io/server-side-tls/ssl-config-generator/
+# https://aralbalkan.com/scribbles/setting-up-ssl-with-nginx-using-a-namecheap-essentialssl-wildcard-certificate-on-digitalocean/
+
+# Redirect non-www to www
 server {
-    listen       80;
-    server_name  trustroots.org www.example.org;
-    return       301 https://www.trustroots.org$request_uri;
+    listen 80;
+    server_name trustroots.org;
+    return 301 https://www.trustroots.org$request_uri;
 }
 
+# - Enable SSL
+# - Redirect non SSL to SSL
+# - Enable Passenger
 server {
-    listen 443;
-
+    listen 80;
+    listen 443 ssl;
+    listen [::]:443 ipv6only=on;
     server_name www.trustroots.org;
 
-    ssl on;
-    ssl_certificate /etc/ssl/certs/trustroots_org.ca-bundle;
-    ssl_certificate_key /etc/ssl/private/trustroots_org.key;
+    # Redirect all non-SSL traffic to SSL.
+    if ($ssl_protocol = "") {
+      rewrite ^ https://$host$request_uri? permanent;
+    }
 
-    # enables all versions of TLS, but not SSLv2 or 3 which are weak and now deprecated.
+    # Enable Passenger
+    # https://www.phusionpassenger.com/
+    passenger_app_root /srv/trustroots;
+    passenger_enabled on;
+    passenger_app_type node;
+    passenger_startup_file server.js;
+    passenger_user simison;
+    passenger_app_env production;
+    passenger_set_cgi_param _PASSENGER_NODE_CONTROL_SERVER 1;
+
+    # Sticky sessions are required for long polling support (socket.io)
+    passenger_sticky_sessions on;
+    passenger_min_instances 1;
+
+    # Turn friendly error pages off for production
+    passenger_friendly_error_pages off;
+
+
+    # SSL certs
+    ssl_certificate #####/trustroots_org.cer;
+    ssl_certificate_key #####/trustroots_org_key.pem;
+
+    ssl_session_timeout 5m;
+    ssl_session_cache shared:SSL:50m;
+
+    # Diffie-Hellman parameter for DHE ciphersuites, recommended 2048 bits
+    #ssl_dhparam /etc/ssl/certs/trustroots_org_dhparam.pem;
+
+    # intermediate configuration. tweak to your needs.
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
-
-    # Disables all weak ciphers
-    ssl_ciphers ssl_ciphers "ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES25$
-
+    ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GC$
     ssl_prefer_server_ciphers on;
 
-    location / {
-        proxy_pass http://localhost:3000;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-    }
+    # HSTS
+    add_header Strict-Transport-Security max-age=15768000;
+
+    # Static files
+    root /srv/trustroots/public;
 }
+
+passenger_pre_start https://www.trustroots.org/;
 ```
 
 # Cron
