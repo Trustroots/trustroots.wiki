@@ -1,4 +1,4 @@
-# TrustRoots
+# Trustroots
 * [About](https://www.trustroots.org/#!/about)
 * [Blog](http://ideas.trustroots.org)
 
