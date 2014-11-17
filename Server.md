@@ -1,3 +1,5 @@
+[DigitalOcean](https://www.digitalocean.com/) dropplet
+
 # Nginx
 
 * Redirect port 80 to 443.
@@ -86,3 +88,6 @@ Add [DB backup script](https://github.com/Trustroots/trustroots/blob/master/scri
 
 # Backups
 `/srv/backups/`
+
+# Database
+* [MongoDB](http://www.mongodb.org/)
