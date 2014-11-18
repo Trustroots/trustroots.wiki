@@ -13,7 +13,7 @@ _Enabling the latent trust between humans._
 * Aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet)
 * Everyone pushes to master _often_. Keep feature branches at your personal repo.
 * [Tests](http://meanjs.org/docs.html#server-tests), [tests](http://meanjs.org/docs.html#angularjs-tests), [tests](https://travis-ci.org/)... ([todo](https://github.com/Trustroots/trustroots/issues/34))
-* Update at the server by running `bash /srv/trustroots/scripts/update.sh`
+* Deploy at the server by running `bash /srv/trustroots/scripts/deploy.sh`
 * [[Monitoring]] for any errors
 
 # System
