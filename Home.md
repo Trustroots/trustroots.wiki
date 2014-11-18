@@ -7,6 +7,13 @@
 * [[Database]] scheme
 * [[Angular Directives]]
 
+# Development
+* Aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet)
+* Everyone pushes to master _often_. Keep feature branches at your personal repo.
+* Tests, tests, tests... (todo)
+* Update at the server by running `bash /srv/trustroots/scripts/update.sh`
+* [[Monitoring]] for any errors
+
 # System
 * [[Server]]
 * [[Monitoring]]
