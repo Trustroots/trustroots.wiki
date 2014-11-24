@@ -1,4 +1,4 @@
-Other services we highly resonate with:
+Stuff that's along the same lines
 
 * Hitchwiki.org
 * Trashwiki.org
