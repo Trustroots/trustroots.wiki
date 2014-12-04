@@ -25,8 +25,8 @@
 - **additionalProvidersData**
 - **roles** ([user, admin])
 - **seen** (date)
-- **updated** (date) — *any of this info was updated via profile update controller*
-- **created** (date) — *registration*
+- **updated** (date) — _when any of this info was updated via profile update controller_
+- **created** (date) — _registration_
 - **avatarSource** (none|gravatar|facebook|local)
 - **newsletter**
 - **resetPasswordToken**
@@ -43,18 +43,18 @@
 
 ## Offers
 - **_id**
-- **type** [hosting,meet] — *in future also toher types?*
+- **type** [hosting,meet] — _in future also other types?_
 - **[User](#Users)** (_id)
 - **status** (yes|maybe|no)
 - **description** (string)
-- **noOfferDescription** (string) — *used when **status** is "no"*
+- **noOfferDescription** (string) — _used when **status** is "no"_
 - **maxGuests** (int)
 - **updated** (date)
 - **location** ([lat,lng])
 - **locationFuzzy** ([lat,lng])
 
 ## Threads
-*Much of a cache table for [Message](#Messages)*
+_Much of a cache table for [Message](#Messages)_
 - **_id**
 - **[Participant1](#Users)** (_id)
 - **[Participant2](#Users)** (_id)
@@ -66,13 +66,13 @@
 - **[UserTo](#Users)** (_id)
 - **content** (string)
 - **created** (date)
-- **read** (boolean) — *if **UserTo** has seen the message.*
+- **read** (boolean) — _if **UserTo** has seen the message._
 
 ## Events (TODO)
-*Much along the lines of [Riotevent](https://github.com/riotevent).*
+_Much along the lines of [Riotevent](https://github.com/riotevent)._
 
 ## Sessions
-*[Passport](http://passportjs.org/) stuff.*
+_[Passport](http://passportjs.org/) stuff._
 - **_id**
 - **session** (json)
 - **expires** (date)
