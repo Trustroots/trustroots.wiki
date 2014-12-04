@@ -56,9 +56,9 @@
 ## Threads
 _Much of a cache table for [Message](#Messages)_
 - **_id**
-- **[Participant1](#Users)** (_id)
-- **[Participant2](#Users)** (_id)
-- **[Message](#Messages)** (_id)
+- **[participant1](#Users)** (_id)
+- **[participant2](#Users)** (_id)
+- **[message](#Messages)** (_id)
 
 ## Messages
 - **_id**
