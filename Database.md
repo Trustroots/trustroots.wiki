@@ -62,11 +62,11 @@ _Much of a cache table for [Message](#Messages)_
 
 ## Messages
 - **_id**
-- **[UserFrom](#Users)** (_id)
-- **[UserTo](#Users)** (_id)
+- **[userFrom](#Users)** (_id)
+- **[userTo](#Users)** (_id)
 - **content** (string)
 - **created** (date)
-- **read** (boolean) — _if **UserTo** has seen the message._
+- **read** (boolean) — _if **userTo** has seen the message._
 
 ## Events (TODO)
 _Much along the lines of [Riotevent](https://github.com/riotevent)._
