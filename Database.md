@@ -45,7 +45,7 @@ _Likely to change into array of user ids at some point._
 ## Offers
 - **_id**
 - **type** [hosting,meet] — _in future also other types?_
-- **[User](#Users)** (_id)
+- **[user](#users)** (_id)
 - **status** (yes|maybe|no)
 - **description** (string)
 - **noOfferDescription** (string) — _used when **status** is "no"_
@@ -55,16 +55,16 @@ _Likely to change into array of user ids at some point._
 - **locationFuzzy** ([lat,lng])
 
 ## Threads
-_Much of a cache table for [Message](#Messages)_
+_Much of a cache table for [Message](#messages)_
 - **_id**
-- **[participant1](#Users)** (_id)
-- **[participant2](#Users)** (_id)
-- **[message](#Messages)** (_id)
+- **[participant1](#users)** (_id)
+- **[participant2](#users)** (_id)
+- **[message](#messages)** (_id)
 
 ## Messages
 - **_id**
-- **[userFrom](#Users)** (_id)
-- **[userTo](#Users)** (_id)
+- **[userFrom](#users)** (_id)
+- **[userTo](#users)** (_id)
 - **content** (string)
 - **created** (date)
 - **read** (boolean) — _if **userTo** has seen the message._
