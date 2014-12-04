@@ -9,6 +9,9 @@
 - **username** (required, unique)
 - **email** (required, unique)
 - **emailHash** (md5(**email**)) — *used for example with [Gravatar](http://en.gravatar.com/)*
+- **emailTemporary** (string) - new email is stored here until it is confirmed
+- **emailToken** (string) - for confirming email changes
+- **public** (boolean) - if user's profile should be publicly visible (false until first email confirm) 
 - **description** (string)
 - **birthdate** (date)
 - **gender** (male,female,other)
