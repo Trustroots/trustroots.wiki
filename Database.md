@@ -34,12 +34,13 @@
 
 ## References
 - **_id**
-- **[User](#Users)** (_id)
+- **[user](#users)** (_id)
 
 ## Contacts
+_Likely to change into array of user ids at some point._
 - **_id**
-- **[UserA](#Users)** (_id)
-- **[UserB](#Users)** (_id)
+- **[userA](#users)** (_id)
+- **[userB](#users)** (_id)
 
 ## Offers
 - **_id**
