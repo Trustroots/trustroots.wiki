@@ -1,15 +1,18 @@
-## What can I do?
+## What can I do to help?
 
-spread the word
-test the website
+### Spread the word
+
+### Test the website
+
+### Proofreading
+
+### Coders
+
+
+
+
+### 
 collect email address? better: just a checkbox / dropdown list in profile?
-
-Create instruction pages for
-- coders
-- testing
-proofread
-report bugs on github?
-- spread the word
 
 
 
