@@ -3,6 +3,7 @@
 ### Spread the word
 
 ### Test the website
+* report bugs on github?
 
 ### Proofreading
 
@@ -11,7 +12,7 @@
 
 
 
-### 
+## Keep lists of people who want to volunteer?
 collect email address? better: just a checkbox / dropdown list in profile?
 
 
