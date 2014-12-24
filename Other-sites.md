@@ -1,8 +1,8 @@
 Stuff that's along the same lines
 
 * [Hitchwiki](http://hitchwiki.org)
-* http://trashwiki.org
-* http://nomadwiki.org
+* [Trashwiki](http://trashwiki.org)
+* [Nomadwiki](http://nomadwiki.org)
 * [BeWelcome](http://bewelcome.org)
 * [Nomadnetwork](http://nomadnetwork.org)
 * [Warmshowers](http://warmshowers.org)
