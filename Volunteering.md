@@ -24,14 +24,13 @@
 
 ### Other
 * We plan to set up a legal organisation (or merge into an existing org), hands on experience with this very welcome.
-* You can improve Hitchwiki, Nomadwiki, Trashwiki and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
+* You can improve [Hitchwiki](http://hitchwiki.org], [Nomadwiki](http://nomadwiki.org], [Trashwiki](http://trashwiki.org] and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
 * You're welcome to suggest other things.
 
-
-
 ## Code todo
-[volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
-
+* [volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
+* [Issues](https://github.com/Trustroots/trustroots/issues/)
+* [Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to write some code
 
 ## Previous chats
-2014-12-24 - https://piratenpad.de/9affmVJh4y
+* 2014-12-24 - https://piratenpad.de/9affmVJh4y
