@@ -1,4 +1,4 @@
-[DigitalOcean](https://www.digitalocean.com/) dropplet
+[DigitalOcean](https://www.digitalocean.com/) droplet
 
 # Nginx
 
@@ -78,16 +78,34 @@ server {
 passenger_pre_start https://www.trustroots.org/;
 ```
 
-# Cron
-`sudo crontab -e`
+# Configure backups
+- Located at `/srv/backups/`
+- Backup files synced to [S3](http://aws.amazon.com/s3/)
+- Additionally daily full backup of the server droplet by DigitalOcean
 
-Add [DB backup script](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) to cronjobs:
+1. Install [AWS CLI](https://github.com/aws/aws-cli)
+2. Make sure you have bucket `trustroots-backups` at [S3](http://aws.amazon.com/s3/) and give user access to that bucket
+3. Create a config file with user's access keys `/srv/configs/aws.conf`:
 ```
-@daily /srv/trustroots/scripts/backup-db.sh
+[default]
+aws_access_key_id=ACCESS_KEY
+aws_secret_access_key=SECRET_KEY
+# Optional, to define default region for this profile.
+region=eu-west-1
+```
+3  Add backup scripts for the [DB](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) and [files](https://github.com/Trustroots/trustroots/blob/master/scripts/s3backup.sh) to cronjobs:
+
+Type `sudo crontab -e` and add these lines:
+
+```
+# Backup Trustroots.org DB
+@hourly /srv/trustroots/scripts/backup-db.sh
+
+# Sync backup directory to AWS S3
+@daily /srv/trustroots/scripts/s3backup.sh
 ```
 
-# Backups
-`/srv/backups/`
+If your deployment runs DB migration scripts, create a backup prior to that by running `sudo bash /srv/trustroots/scripts/backup-db.sh`
 
 # Database
-* [MongoDB](http://www.mongodb.org/)
+* Install & setup [MongoDB](http://www.mongodb.org/)
