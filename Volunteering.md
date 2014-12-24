@@ -6,7 +6,7 @@
 * Write a blog post on your blog
 
 ### Test the website
-* Use the website: travel and find hosts
+* Use the website: travel and find and contact hosts
 * Report bugs on GitHub - https://github.com/Trustroots/trustroots/issues/new
 
 ### Proofreading
