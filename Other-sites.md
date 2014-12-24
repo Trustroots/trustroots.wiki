@@ -12,4 +12,5 @@ Stuff that's along the same lines
 * http://thepoosh.org/
 * ~CS
 * ~FB groups
+* [hackercoach](https://github.com/jancborchardt/hackercouch)
 * ~GitHub.com
