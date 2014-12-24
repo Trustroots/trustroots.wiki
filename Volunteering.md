@@ -5,9 +5,15 @@
 * Spread it on Facebook, Twitter
 * Write a blog post on your blog
 
+#### Photos you can use
+* [Logo](www.trustroots.org/modules/core/img/og_image.jpg)
+* [Trampy photo](https://www.trustroots.org/modules/core/img/board/sierranevada2-full.jpg) (Copyright [Simona](http://www.wanderlust.lt))
+* TODO: take screenshots of Trustroots pages with [Dummy](https://www.trustroots.org/#!/profile/dummy) user (ask @simison)
+
 ### Test the website
 * Use the website: travel and find and contact hosts
-* Report bugs on GitHub - https://github.com/Trustroots/trustroots/issues/new
+* Test with different mobile devices, browsers and screen sizes
+* Report bugs [on GitHub](https://github.com/Trustroots/trustroots/issues/new) or use [contact form](http://ideas.trustroots.org/contact/).
 
 ### Proofreading
 * Find spelling errors and send us corrections
