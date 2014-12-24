@@ -1,15 +1,15 @@
 Stuff that's along the same lines
 
-* Hitchwiki.org
-* Trashwiki.org
-* Nomadwiki.org
-* Bewelcome.org
-* Nomadnetwork.org
-* Warmshowers.org
+* [Hitchwiki](http://hitchwiki.org)
+* http://trashwiki.org
+* http://nomadwiki.org
+* [BeWelcome](http://bewelcome.org)
+* [Nomadnetwork](http://nomadnetwork.org)
+* [Warmshowers](http://warmshowers.org)
 * Nomadbase networks
 * http://restaurantday.com/en/
 * http://siivouspaiva.com/en_EN/
 * http://thepoosh.org/
 * ~CS
 * ~FB groups
-* ~Github.com
+* ~GitHub.com
