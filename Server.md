@@ -1,4 +1,6 @@
-[DigitalOcean](https://www.digitalocean.com/) droplet
+Trustroots runs on [DigitalOcean](https://www.digitalocean.com/) droplet.
+
+This is how to configure production server.
 
 # Nginx
 
@@ -78,14 +80,19 @@ server {
 passenger_pre_start https://www.trustroots.org/;
 ```
 
-# Configure backups
-- Located at `/srv/backups/`
-- Backup files synced to [S3](http://aws.amazon.com/s3/)
-- Additionally daily full backup of the server droplet by DigitalOcean
+# SSL
+- From Namecheap.com
+- See how to configure [[SSL-Certificate]].
 
+# Backups
+- Located at `/srv/backups/`
+- Daily full backup of the server droplet by DigitalOcean
+- Daily synced of backups directory to [S3](http://aws.amazon.com/s3/) (database & uploaded files).
+
+## Configure backups
 1. Install [AWS CLI](https://github.com/aws/aws-cli)
 2. Make sure you have bucket `trustroots-backups` at [S3](http://aws.amazon.com/s3/) and give user access to that bucket
-3. Create a config file with user's access keys `/srv/configs/aws.conf`:
+3. Create a config file with user's access keys `/srv/configs/aws.conf`: 
 ```
 [default]
 aws_access_key_id=ACCESS_KEY
