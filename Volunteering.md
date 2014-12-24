@@ -11,10 +11,8 @@
 
 
 
-
-## Keep lists of people who want to volunteer?
-collect email address? better: just a checkbox / dropdown list in profile?
-
+## code todo
+[volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
 
 
 ## Previous chats
