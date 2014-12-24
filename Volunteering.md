@@ -16,7 +16,14 @@
 * Learn http://mean.io/
 * https://github.com/Trustroots/trustroots/
 
-## code todo
+### Other
+* We plan to set up a legal organisation (or merge into an existing org), hands on experience with this very welcome.
+* You can improve Hitchwiki and Nomadwiki articles. We plan to integrate these resources into Trustroots later on.
+* You're welcome to suggest other things.
+
+
+
+## Code todo
 [volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
 
 
