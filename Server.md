@@ -93,10 +93,7 @@ aws_secret_access_key=SECRET_KEY
 # Optional, to define default region for this profile.
 region=eu-west-1
 ```
-3  Add backup scripts for the [DB](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) and [files](https://github.com/Trustroots/trustroots/blob/master/scripts/s3backup.sh) to cronjobs:
-
-Type `sudo crontab -e` and add these lines:
-
+4. Add backup scripts for the [DB](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) and [files](https://github.com/Trustroots/trustroots/blob/master/scripts/s3backup.sh) by typing `sudo crontab -e` and add these lines:
 ```
 # Backup Trustroots.org DB
 @hourly /srv/trustroots/scripts/backup-db.sh
