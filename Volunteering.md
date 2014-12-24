@@ -18,7 +18,7 @@
 
 ### Other
 * We plan to set up a legal organisation (or merge into an existing org), hands on experience with this very welcome.
-* You can improve Hitchwiki and Nomadwiki articles. We plan to integrate these resources into Trustroots later on.
+* You can improve Hitchwiki, Nomadwiki, Trashwiki and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
 * You're welcome to suggest other things.
 
 
