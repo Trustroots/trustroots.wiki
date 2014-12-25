@@ -1,7 +1,15 @@
-* Join the team? [Contact us!](http://ideas.trustroots.org/contact/) or open issues here at Github.
-* Aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet)
+# Join the team?
+* [Contact us!](http://ideas.trustroots.org/contact/)!
+* See [issue list](https://github.com/Trustroots/trustroots/issues/)
+* We're quite planned and tasks are done in prioritised order so starting to write code without communicating with the team first mixes up things.
+* Features list is kept short and simple. While many things would be awesome to have, it sometimes makes more sense to make less but better.
+* It's also better if you get familiar with the code base (and we with your skill level) first with smaller tasks.
+* We're looking forward to work with proactive, talented hackers! :-)
+
+# How to write code
+* See [contributing](https://github.com/Trustroots/trustroots/blob/master/CONTRIBUTING.md) for details
+* We're aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet)
 * Everyone pushes to master _often_. Keep possible feature branches at your personal repo if you wish.
-* [Tests](http://meanjs.org/docs.html#server-tests), [tests](http://meanjs.org/docs.html#angularjs-tests), [tests](https://travis-ci.org/)... ([todo](https://github.com/Trustroots/trustroots/issues/34))
-* Deploy at the server by running `sudo bash /srv/trustroots/scripts/deploy.sh`. This will pull latest master, run `npm update` & `bower update`, `grunt build` and restart Passenger instances. In the future it might do something for DB migrations as well. Ideas/examples for the process are welcome!
+* [Tests](http://meanjs.org/docs.html#server-tests), [tests](http://meanjs.org/docs.html#angularjs-tests), [tests](https://travis-ci.org/)... (BIG [TODO](https://github.com/Trustroots/trustroots/issues/34))
+* Deploy at the server by running `sudo bash /srv/trustroots/scripts/deploy.sh`. This will pull latest master, run `npm update` & `bower update`, `grunt build` and restart Passenger instances. In the future it might do something for DB migrations as well and [show maintenance page](https://github.com/Trustroots/trustroots/issues/55) in between. Ideas/examples for the process are welcome!
 * [[Monitoring]] for any errors
-* See [contributing](https://github.com/Trustroots/trustroots/blob/master/CONTRIBUTING.md)
