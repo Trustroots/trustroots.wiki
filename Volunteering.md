@@ -23,7 +23,7 @@
 * ...or optionally [use Github](https://guides.github.com/activities/hello-world/) and commit like a ninja. :-)
 
 ### Coders
-* See [Development](https://github.com/Trustroots/trustroots/wiki#development)
+* See [[Development]]
 * Check [issues](https://github.com/Trustroots/trustroots/issues/)
 * [Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to help
 
