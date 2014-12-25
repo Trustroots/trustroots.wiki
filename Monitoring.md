@@ -9,7 +9,7 @@ You can also inspect [Passenger's](https://www.phusionpassenger.com/) status wit
 - See [configuring](https://rpm.newrelic.com/accounts/822478/servers/get_started#platform=debian)
 
 ## Visitor count/flow
-* See: #9
+* See: <https://github.com/Trustroots/trustroots/issues/9>
 * Now GA — looking into Piwik for future
 
 ## Emails
