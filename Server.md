@@ -1,4 +1,4 @@
-Trustroots runs on [DigitalOcean](https://www.digitalocean.com/) droplet.
+Trustroots runs on [DigitalOcean](https://www.digitalocean.com/) Ubuntu droplet.
 
 This is how to configure production server.
 
