@@ -34,6 +34,9 @@
 
 ## Easy Peasy Code Todos
 * [Volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
+* [Missing languages](https://github.com/Trustroots/trustroots/issues/98)
+* [Wrong age in profile](https://github.com/Trustroots/trustroots/issues/99)
+* [Flash messages](https://github.com/Trustroots/trustroots/issues/24)
 
 ## Previous chats
 * 2014-12-24 - https://piratenpad.de/9affmVJh4y
