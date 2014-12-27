@@ -28,7 +28,7 @@
 * [Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to help
 
 ### Other
-* We plan to set up a legal organisation (or merge into an existing org), hands on experience with this very welcome.
+* We plan to set up a [legal organization](https://github.com/Trustroots/trustroots/wiki/Legal) (or merge into an existing org), hands on experience with this very welcome.
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
 * You're welcome to suggest other things.
 
