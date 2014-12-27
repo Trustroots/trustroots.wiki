@@ -32,11 +32,15 @@
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
 * You're welcome to suggest other things.
 
-## Easy Peasy Code Todos
+## Easy Peasy Todos (mostly coding)
 * [Volunteering option in profile](https://github.com/Trustroots/trustroots/issues/75)
 * [Missing languages](https://github.com/Trustroots/trustroots/issues/98)
 * [Wrong age in profile](https://github.com/Trustroots/trustroots/issues/99)
 * [Flash messages](https://github.com/Trustroots/trustroots/issues/24)
+
+### Issues by labels
+[Easy](https://github.com/Trustroots/trustroots/labels/easy), [Texts](https://github.com/Trustroots/trustroots/labels/Texts), [Help wanted](https://github.com/Trustroots/trustroots/labels/help%20wanted).
+
 
 ## Previous chats
 * 2014-12-24 - https://piratenpad.de/9affmVJh4y
