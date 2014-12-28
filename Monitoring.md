@@ -14,3 +14,11 @@ You can also inspect [Passenger's](https://www.phusionpassenger.com/) status wit
 
 ## Emails
 * See [Mandrill](https://mandrillapp.com/) dashboard
+
+## Uptime
+
+* Free [pingdom](https://www.pingdom.com/free/) account, will send emails if server is down
+
+## Watchdog
+
+* [Monit](http://mmonit.com/monit/) should be running everywhere
