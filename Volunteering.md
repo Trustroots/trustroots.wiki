@@ -1,5 +1,7 @@
 [Trustroots](https://www.trustroots.org) is a network of people who believe in trust. If you want to help  grow this network you can find some things to do here. 
 
+We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
+
 ## What can I do to help?
 
 ### Spread the word
