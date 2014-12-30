@@ -8,11 +8,8 @@ We still have to concentrate building more solid structure for volunteering. Ide
 * Tell your friends
 * Spread it on Facebook, Twitter
 * Write a blog post on your blog
+* [[Photos]] you can use
 
-#### Photos you can use
-* [Logo](https://www.trustroots.org/modules/core/img/og_image.jpg) or [logos](https://github.com/Trustroots/trustroots/tree/master/public/modules/core/img/logo)
-* [Trampy photo](https://www.trustroots.org/modules/core/img/board/sierranevada2-full.jpg) (Copyright [Simona](http://www.wanderlust.lt))
-* TODO: take screenshots of Trustroots pages with [Dummy](https://www.trustroots.org/#!/profile/dummy) user (ask @simison)
 
 ### Test the website
 * Use the website: travel and find and contact hosts
