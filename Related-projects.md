@@ -1,8 +1,19 @@
 Please add projects that focus on free software and real life sharing.
 
+## Our other projects
+* [Hitchwiki](http://hitchwiki.org)
+* [Trashwiki](http://trashwiki.org)
+* [Nomadwiki](http://nomadwiki.org)
 
 ## Hospex
-[BeWelcome](https://www.bewelcome.org/) free software non profit democratic hospitality exchange
+* [BeWelcome](https://www.bewelcome.org/) free software non profit democratic hospitality exchange
+* [Nomadnetwork](http://nomadnetwork.org)
+* [Warmshowers](http://warmshowers.org)
+* [ThePoosh](http://thepoosh.org/)
+* [Volunteersbase](http://www.volunteersbase.com/)
+
+## Geeky
+* [Hackercouch](https://github.com/jancborchardt/hackercouch)
 
 ## F/OSS Administration
 https://snowdrift.coop/ - patronage system funding freely-licensed works
