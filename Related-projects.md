@@ -1,8 +1,8 @@
 Only add projects that focus on free software and sharing.
 
 
-== Hospex ==
+## Hospex
 bewelcome
 
-== What? ==
+## What? 
 https://snowdrift.coop/ - *add one-liner description*
