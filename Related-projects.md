@@ -1,4 +1,4 @@
-Only add projects that focus on free software and sharing.
+Please add projects that focus on free software and real life sharing.
 
 
 ## Hospex
