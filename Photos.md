@@ -10,7 +10,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 ### I found these photos, they'd be great, but please ask them first:
 * [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
 
-## Photos from Flickr and Wikipedia
+## Photos from other sources
 * Flickr has [quite a lot of Creative Commons media](https://www.flickr.com/search/?text=hitchhiking&sort=relevance&license=1%2C2%2C3%2C4%2C5%2C6)
 * [Wikipedia Commons](https://commons.wikimedia.org/) has a lot of photos as well.
 
