@@ -7,8 +7,8 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 ## Photo donations
 * [Wesley Stanford](http://instagram.com/dualhorizons/) ([Dualhorizons](http://www.dualhorizons.blogspot.co.uk/))
 
-## I found these photos, they'd be great, but please ask them first:
-* —
+### I found these photos, they'd be great, but please ask them first:
+* [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
 
 ## Photos from Flickr and Wikipedia
 * Flickr has [quite a lot of Creative Commons media](https://www.flickr.com/search/?text=hitchhiking&sort=relevance&license=1%2C2%2C3%2C4%2C5%2C6)
