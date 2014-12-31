@@ -16,4 +16,4 @@ See [[Development]]
 * [[SSL Certificate]]
 
 # Other
-* [[Other sites]] we highly resonate with.
+* [[Related projects]] we highly resonate with.
