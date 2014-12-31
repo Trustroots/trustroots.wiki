@@ -113,3 +113,6 @@ If your deployment runs DB migration scripts, create a backup prior to that by r
 
 # Database
 * Install & setup [MongoDB](http://www.mongodb.org/)
+
+# People with rights to access the server, databases and statistics
+Kasper, Callum, Mikael.
