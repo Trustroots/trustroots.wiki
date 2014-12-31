@@ -6,6 +6,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 
 ## Photo donations
 * [Wesley Stanford](http://instagram.com/dualhorizons/) ([Dualhorizons](http://www.dualhorizons.blogspot.co.uk/))
+* [Michele](https://500px.com/mcolombo) ([contact](http://about.me/amcolombo))
 
 ### I found these photos, they'd be great, but please ask them first:
 * [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
