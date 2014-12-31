@@ -19,4 +19,6 @@ Please add projects that focus on free software and real life sharing.
 * [BorrowMyBike](http://www.borrowmybike.org)
 
 ## F/OSS Administration
-https://snowdrift.coop/ - patronage system funding freely-licensed works
+* [Snowdrift](https://snowdrift.coop/) - patronage system funding freely-licensed works
+* [BountySource](https://www.bountysource.com/teams/trustroots)
+* [GratiPay](https://gratipay.com/for/trustroots/)
