@@ -15,5 +15,8 @@ Please add projects that focus on free software and real life sharing.
 ## Geeky
 * [Hackercouch](https://github.com/jancborchardt/hackercouch)
 
+## Sharing
+* [BorrowMyBike](http://www.borrowmybike.org)
+
 ## F/OSS Administration
 https://snowdrift.coop/ - patronage system funding freely-licensed works
