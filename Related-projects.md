@@ -18,7 +18,7 @@ Please add projects that focus on free software and real life sharing.
 ## Sharing
 * [BorrowMyBike](http://www.borrowmybike.org)
 
-## F/OSS Administration
+## F/OSS Administration/funds
 * [Snowdrift](https://snowdrift.coop/) - patronage system funding freely-licensed works
 * [NLnet Foundation](https://nlnet.nl)
 * [BountySource](https://www.bountysource.com/teams/trustroots)
