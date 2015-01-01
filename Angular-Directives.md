@@ -35,3 +35,6 @@ Usage:
 ```html
 <div tr-location data-location="model"></div>
 ```
+
+## Flash Messages
+See [message-center](https://github.com/mateu-aguilo-bosch/message-center)
