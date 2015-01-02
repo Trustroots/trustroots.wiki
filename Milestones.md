@@ -24,3 +24,4 @@ If you're not sure what to work on, check the "next up" milestone. This is the s
 
 It doesn't mean that you can't work on other things. We value all progress. If you think a decentralized Trustroots is gonna be the bomb, go ahead and start hacking on that.
 
+See also [[volunteering]] and [[development]].
