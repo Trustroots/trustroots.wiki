@@ -1,4 +1,5 @@
 Our first (early 2015) way to structure tasks and attempt at project management.
+This will probably change and develop over time.
 
 ## Milestones
 
