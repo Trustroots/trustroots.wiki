@@ -102,11 +102,11 @@ region=eu-west-1
 ```
 4. Add backup scripts for the [DB](https://github.com/Trustroots/trustroots/blob/master/scripts/backup-db.sh) and [files](https://github.com/Trustroots/trustroots/blob/master/scripts/s3backup.sh) by typing `sudo crontab -e` and add these lines:
 ```
-# Backup Trustroots.org DB
-@hourly /srv/trustroots/scripts/backup-db.sh
+# Backup Trustroots.org DB, once per hour (at x:00)
+0 * * * * /srv/trustroots/scripts/backup-db.sh >/dev/null 2>&1
 
-# Sync backup directory to AWS S3
-@daily /srv/trustroots/scripts/s3backup.sh
+# Sync backup directory to AWS S3, once per hour (at x:10)
+10 * * * * /srv/trustroots/scripts/s3backup.sh >/dev/null 2>&1
 ```
 
 If your deployment runs DB migration scripts, create a backup prior to that by running `sudo bash /srv/trustroots/scripts/backup-db.sh`
