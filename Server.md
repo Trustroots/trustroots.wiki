@@ -114,5 +114,11 @@ If your deployment runs DB migration scripts, create a backup prior to that by r
 # Database
 * Install & setup [MongoDB](http://www.mongodb.org/)
 
+# Swap
+* Follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04)
+* Swap file 4 Gt
+* Set `vm.swappiness` to 10
+* Set `vfs_cache_pressure` to 50
+
 # People with rights to access the server, databases and statistics
 Kasper, Callum, Mikael.
