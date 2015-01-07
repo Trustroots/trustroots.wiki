@@ -1,5 +1,3 @@
-# Troubleshooting errors when running Trustroots
-
 _Expect problems and eat them for breakfast._
 
 ### Error related to node-gyp
