@@ -18,3 +18,6 @@ Make sure you have [Bower](http://bower.io/) installed and then run `bower insta
 
 ### Error at signup
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
+
+### Cannot find module './secret/development'
+Make sure you've created `./secret/development.js` as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
