@@ -21,3 +21,7 @@ Make sure you've set mailer settings as described at [install instructions](http
 
 ### Cannot find module './secret/development'
 Make sure you've created `./secret/development.js` as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
+
+### NPM giving EACCESS errors
+You probably have an issue with directory permissions. Read http://stackoverflow.com/a/16151707 for how to fix it.
+You shouldn't run update scripts with sudo.
