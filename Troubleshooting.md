@@ -25,3 +25,9 @@ Make sure you've created `./secret/development.js` as described at [install inst
 ### NPM giving EACCESS errors
 You probably have an issue with directory permissions. Read http://stackoverflow.com/a/16151707 for how to fix it.
 You shouldn't run update scripts with sudo.
+
+### My database is not up to date with model
+Try to run migration script by typing `migrate`. If this doesn't work, install migration module globally `npm install -g migrate` and then try again. You can also empty your database and run `node ./scripts/fillTestData.js 1000` to get yourself fresh database.
+
+### Migration script says "SyntaxError: Unexpected end of input"
+Might be caused by `migrations/.migrate` file. Try removing/renaming it.
