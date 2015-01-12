@@ -14,6 +14,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 ## Photos from other sources
 * Flickr has [quite a lot of Creative Commons media](https://www.flickr.com/search/?text=hitchhiking&sort=relevance&license=1%2C2%2C3%2C4%2C5%2C6)
 * [Wikipedia Commons](https://commons.wikimedia.org/) has a lot of photos as well.
+* [Hitchwiki](http://hitchwiki.org/en/Press_images) has a press image section as well with related images from the community.
 
 ## Adding photos
 * Add photos to [/public/modules/core/img/board](https://github.com/Trustroots/trustroots/tree/master/public/modules/core/img/board) directory and [board.less](https://github.com/Trustroots/trustroots/blob/master/public/modules/core/less/board.less#L81-L85).
