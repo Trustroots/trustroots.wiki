@@ -1,4 +1,4 @@
-From http://www.oscr.org.uk/media/1038/cscios_a_guide.pdf
+Copied from http://www.oscr.org.uk/media/1038/cscios_a_guide.pdf
 
 A SCIO’s constitution must contain:
 *	 Its name and the charitable purposes for which the SCIO is established
