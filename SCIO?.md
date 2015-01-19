@@ -3,8 +3,8 @@ From http://www.oscr.org.uk/media/1038/cscios_a_guide.pdf
 A SCIO’s constitution must contain:
 *	 Its name and the charitable purposes for which the SCIO is established
 *	 Membership rules
-**  Who is eligible to be a member?
-**  How does a person become a member?
+ - Who is eligible to be a member?
+ - How does a person become a member?
 
 *	 Charity trustee rules
    Who is eligible to be a charity trustee?
