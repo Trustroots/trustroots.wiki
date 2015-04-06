@@ -13,6 +13,7 @@ See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) 
 * We're aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet) and [discussing about dev/staging](https://github.com/Trustroots/trustroots/issues/117)
 * Everyone pushes to master _often_. Keep feature branches at your personal repo.
 * [Tests](http://meanjs.org/docs.html#server-tests), [tests](http://meanjs.org/docs.html#angularjs-tests), [tests](https://travis-ci.org/)... (BIG [TODO](https://github.com/Trustroots/trustroots/issues/34))
+* Write [JSDoc](http://usejsdoc.org/) comment blocks, please.
 * [Mikael](github.com/simison) is responsible of deployments to production, ask more for details.
 
 # The application
