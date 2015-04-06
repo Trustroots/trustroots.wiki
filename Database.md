@@ -1,3 +1,5 @@
+TODO: Move to code using http://usejsdoc.org/ format.
+
 # Trustroots Database
 
 ## Users
