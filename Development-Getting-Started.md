@@ -14,7 +14,7 @@ Trustroots is built on MEAN. They have [great documentation](http://meanjs.org/d
 You might want to read the [folder structure](http://meanjs.org/docs.html#folder-structure) to get a handle on how things are laid out. A quick summary:
 
 * `app/` contains all the backend, server side stuff
-  * `app/models` defines the [mongoose](http://mongoosejs.com/) models. There are only a few, so it might be worth scanning them to understand the data model.
+  * `app/models` defines the [Mongoose](http://mongoosejs.com/) models. There are only a few, so it might be worth scanning them to understand the data model. For in depth description, see [[database]].
   * `app/controllers` as you'd expect, Express controllers live here.
   * `app/routes` links url paths to controllers
   * `app/tests` defines tests run server side
