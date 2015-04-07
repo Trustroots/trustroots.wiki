@@ -1,6 +1,6 @@
 _Expect problems and eat them for breakfast._
 
-### Can't run test.py
+### Can't run Selenium tests (test.py)
 * Do you have selenium installed? `pip install selenium`
 * Do you have pip/setuptools installed? `wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py && rm get-pip.py`
 * Is your python version 2.x? `python --version`
