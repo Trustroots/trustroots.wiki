@@ -5,7 +5,8 @@ This is how to configure production server.
 # Nginx
 
 * Redirect port 80 to 443.
-* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/)
+* Redirect non-www to www.
+* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/).
 
 File `/etc/nginx/sites-enabled/trustroots_org.conf`:
 
