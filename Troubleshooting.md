@@ -1,5 +1,10 @@
 _Expect problems and eat them for breakfast._
 
+### Can't run test.py
+* Do you have selenium installed? `pip install selenium`
+* Do you have pip/setuptools installed? `wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py && rm get-pip.py`
+* Is your python version 2.x? `python --version`
+
 ### Error related to node-gyp
 If you get errors about `node-gyp` when doing `npm install/update`, check you have [build tools installed](https://github.com/TooTallNate/node-gyp#installation). 
 * For **Windows** you might need to install python or Visual Studio.
