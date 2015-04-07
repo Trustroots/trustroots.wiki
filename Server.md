@@ -76,8 +76,8 @@ server {
 
 
     # SSL certs
-    ssl_certificate #####/trustroots_org.cer;
-    ssl_certificate_key #####/trustroots_org_key.pem;
+    ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
+    ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
 
     ssl_session_timeout 5m;
     ssl_session_cache shared:SSL:50m;
