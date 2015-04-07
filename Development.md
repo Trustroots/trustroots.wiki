@@ -53,7 +53,7 @@ Convention is as follows:
 * Template name matches route name
 * Nested routes are simply concatenated like `usersSingleReferences` or `usersSinglePhotosSingle`
 
-Examples
+### Examples
 
 * `/users` route name `users`
 * `/users/:username` route name `usersSingle`
@@ -64,3 +64,7 @@ Examples
 * `/users/:username/photos/:photoId/edit` route name `usersSinglePhotosSingleEdit`
 * `/messages` route name `messages`
 * `/messages/:userId` route name `messagesThread` - deviates because it is `userId` not `messageId`
+
+## Browserstack
+
+We have a free [automate account](https://www.browserstack.com/automate) with Browserstack - this is free for open source project. This makes it very easy for us to test the project on tons of different browsers on various platforms, including [MSIE](https://github.com/Trustroots/trustroots/issues/45).
