@@ -25,10 +25,6 @@ server {
     server_name trustroots.org;
     return 301 https://www.trustroots.org$request_uri;
 
-    # Maximum allowed size of the client request body, 
-    # specified in the “Content-Length” request header field
-    client_max_body_size 10M;
-
     # SSL certs
     ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
     ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
@@ -62,6 +58,14 @@ server {
     if ($ssl_protocol = "") {
       rewrite ^ https://$host$request_uri? permanent;
     }
+    # Redirect all non-www traffic to www.
+    if ($server_name != "www.trustroots.org") {
+      rewrite ^ https://www.trustroots.org$request_uri? permanent;
+    }
+
+    # Maximum allowed size of the client request body, 
+    # specified in the “Content-Length” request header field
+    client_max_body_size 10M;
 
     # Enable Passenger
     # https://www.phusionpassenger.com/
@@ -69,7 +73,7 @@ server {
     passenger_enabled on;
     passenger_app_type node;
     passenger_startup_file server.js;
-    passenger_user trustroots;
+    passenger_user www-data;
     passenger_app_env production;
     passenger_set_cgi_param _PASSENGER_NODE_CONTROL_SERVER 1;
 
