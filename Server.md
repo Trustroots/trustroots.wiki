@@ -25,6 +25,10 @@ server {
     server_name trustroots.org;
     return 301 https://www.trustroots.org$request_uri;
 
+    # Maximum allowed size of the client request body, 
+    # specified in the “Content-Length” request header field
+    client_max_body_size 10M;
+
     # SSL certs
     ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
     ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
