@@ -4,10 +4,11 @@ We still have to concentrate building more solid structure for volunteering. Ide
 
 ## What can I do to help?
 
-### Spread the word
+### Spread the word!
 * Tell your friends
-* Spread it on Facebook, Twitter
-* Write a blog post on your blog
+* Spread it on social media
+* Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots)
+* Write a blog post on your blog (and let us know so that we can share it forward!)
 * [[Photos]] you can use
 
 
