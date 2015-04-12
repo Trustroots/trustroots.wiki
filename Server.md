@@ -138,6 +138,16 @@ region=eu-west-1
 
 If your deployment runs DB migration scripts, create a backup prior to that by running `sudo bash /srv/trustroots/scripts/backup-db.sh`
 
+#### Updating AWS client ([via](https://trepmal.com/2014/03/12/automating-backups-to-amazon-s3/))
+- As in; it's not installed via python pip
+- Test you have the latest; `aws --version`
+- Update:
+```
+wget https://s3.amazonaws.com/aws-cli/awscli-bundle.zip
+unzip awscli-bundle.zip
+sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
+```
+
 # Database
 * Install & setup [MongoDB](http://www.mongodb.org/)
 
