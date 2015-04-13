@@ -39,4 +39,6 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
 
 [Easy issues](../labels/easy) are a great place to start. These should be issues which are fairly easily fixable. Hopefully with the folder layout above, and a little diving into the code, you should be able to find and fix one or two of these issues. If you're just starting out with the code, these are a great way to contribute something really useful very quickly.
 
+If you feel like checking out some docs before diving in, we recommend getting familiar especially with [AngularJS](https://angularjs.org/) as it intends to have steep learning curve.
+
 Adding more significant features, major refactoring, and so on are typically handled by more experienced developers in the team. Don't forget to jump on [#trustroots on freenode](http://webchat.freenode.net/?channels=trustroots) to say hola, and hit us up there or in the issues if you have any questions. Thanks for helping out, we really appreciate it.
