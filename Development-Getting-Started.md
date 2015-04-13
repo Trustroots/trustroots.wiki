@@ -19,14 +19,17 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
   * `app/routes` links url paths to controllers
   * `app/tests` defines tests run server side
   * `app/views` contains email templates and initial rendered index.html
-  * `app/jobs` node-cron jobs (see config/agenda.js for more)
+  * `app/jobs` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (~cron) jobs (see config/agenda.js for more)
 * `public/` contains all the client side stuff
   * `public/modules` contains one folder for each "component" of the site, this is where most of the interesting client side stuff lives
+    * `public/modules/*/less` is where you'll find **styles**
     * `public/modules/*/views` is where you'll find **templates**
+    * `public/modules/*/services` is where you'll find [Angular **services**](https://docs.angularjs.org/guide/services), mostly for connecting to REST API points
+    * `public/modules/*/config` contains the **client side** routes and other configs
     * `public/modules/*/controllers` contains the angular **client side** controllers
-  * `public/less` contains the site wide styles
+  * `public/less` contains the site wide style variables
 * `config/` ta-da, configs!
-  * `config/agenda.js` node-cron
+  * `config/agenda.js` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (kinda like cron)
   * `config/passport.js` [PassportJS](http://passportjs.org/)
   * `config/env` primary config files
   * `config/secret` files overriding /env files, put here your adjustments you don't want have publicly at the repo.
