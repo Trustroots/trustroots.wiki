@@ -18,12 +18,19 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
   * `app/controllers` as you'd expect, Express controllers live here.
   * `app/routes` links url paths to controllers
   * `app/tests` defines tests run server side
-  * `app/views` contains email templates and other stuff, you can probably ignore this and `app/jobs`
+  * `app/views` contains email templates and initial rendered index.html
+  * `app/jobs` node-cron jobs (see config/agenda.js for more)
 * `public/` contains all the client side stuff
   * `public/modules` contains one folder for each "component" of the site, this is where most of the interesting client side stuff lives
     * `public/modules/*/views` is where you'll find **templates**
     * `public/modules/*/controllers` contains the angular **client side** controllers
   * `public/less` contains the site wide styles
+* `config/` ta-da, configs!
+  * `config/agenda.js` node-cron
+  * `config/passport.js` [PassportJS](http://passportjs.org/)
+  * `config/env` primary config files
+  * `config/secret` files overriding /env files, put here your adjustments you don't want have publicly at the repo.
+  * `config/strategies` PassportJS files (yeah not strictly configs...)
 
 ## Get stuck in
 
