@@ -34,6 +34,9 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
   * `config/env` primary config files
   * `config/secret` files overriding /env files, put here your adjustments you don't want have publicly at the repo.
   * `config/strategies` PassportJS files (yeah not strictly configs...)
+* `bower.js` frontend packages, managed with [Bower](http://bower.io/)
+* `package.js` backend packages, managed with [NPM](https://www.npmjs.com/)
+
 
 ## Get stuck in
 
