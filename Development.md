@@ -18,6 +18,7 @@ See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) 
 
 # The application
 * **MEAN** stack with [MEAN.js](http://meanjs.org/) boilerplate: [MongoDB](www.mongodb.org), [ExpressJS](http://expressjs.com/), [AngularJS](https://angularjs.org/), [NodeJS](http://nodejs.org/). Additionally stuff like [Bootstrap](http://getbootstrap.com/), [Leaflet](http://leafletjs.com/) etc. 
+* You can have many of those docs offline with [DevDocs.io](http://devdocs.io/)
 * [[Database]] scheme
 * [[Angular Directives]]
 
