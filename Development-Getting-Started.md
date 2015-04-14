@@ -1,13 +1,11 @@
 OK, so you've read the [[dev|Development]] page, you're running the code locally, and now you're ready to dive into the code. Wonderful. Welcome.
 
-You can also contact [Mikael](http://www.mikaelkorpela.fi/) and he'll walk you in to the project. 
-
 ## MEAN
 
 Trustroots is built on MEAN. They have [great documentation](http://meanjs.org/docs.html). Here's a few general pointers to get started:
 
-* The app uses Mongo for data storage.
-* Node / Express server side to publish APIs
+* The app uses [MongoDB](https://www.mongodb.org/) for data storage.
+* Node / Express server side to publish APIs.
 * Angular client side to pull from APIs and render templates.
 * The development stack is glued together with [grunt](http://gruntjs.com/) and other magic.
 
@@ -47,3 +45,5 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
 If you feel like checking out some docs before diving in, we recommend getting familiar especially with [AngularJS](https://angularjs.org/) as it intends to have steep learning curve.
 
 Adding more significant features, major refactoring, and so on are typically handled by more experienced developers in the team. Don't forget to jump on [#trustroots on freenode](http://webchat.freenode.net/?channels=trustroots) to say hola, and hit us up there or in the issues if you have any questions. Thanks for helping out, we really appreciate it.
+
+PS. You can also contact [Mikael](http://www.mikaelkorpela.fi/) and he'll walk you in to the project. 
