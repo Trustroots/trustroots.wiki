@@ -1,5 +1,7 @@
 OK, so you've read the [[dev|Development]] page, you're running the code locally, and now you're ready to dive into the code. Wonderful. Welcome.
 
+You can also contact [Mikael](http://www.mikaelkorpela.fi/) and he'll walk you in to the project. 
+
 ## MEAN
 
 Trustroots is built on MEAN. They have [great documentation](http://meanjs.org/docs.html). Here's a few general pointers to get started:
