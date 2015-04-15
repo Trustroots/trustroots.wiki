@@ -1,3 +1,5 @@
+We've got bunch of oAuth apps where dev.trustroots.org or www.trustroots.org can be connected.
+
 ## Twitter
 [Trustroots](https://twitter.com/trustroots) account has two apps, production and dev. Mikael+Callum+Kasper has access.
 
