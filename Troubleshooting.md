@@ -26,12 +26,9 @@ Make sure you have [Bower](http://bower.io/) installed and then run `bower insta
 ### Error at signup
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
 
-### Cannot find module './secret/development'
-Make sure you've created `./secret/development.js` as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
-
 ### NPM giving EACCESS errors
-You probably have an issue with directory permissions. Read http://stackoverflow.com/a/16151707 for how to fix it.
-You shouldn't run update scripts with sudo.
+You probably have an issue with directory permissions. Read [this answer](http://stackoverflow.com/a/16151707) for how to fix it.
+You shouldn't run update scripts with sudo anyway.
 
 ### My database is not up to date with model
 Try to run migration script by typing `migrate`. If this doesn't work, install migration module globally `npm install -g migrate` and then try again. You can also empty your database and run `node ./scripts/fillTestData.js 1000` to get yourself fresh database.
