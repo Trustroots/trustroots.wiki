@@ -11,6 +11,8 @@ If you get errors about `node-gyp` when doing `npm install/update`, check you ha
 * For **OSX** you'll probably need to install XCode and Command line tools.
 * For **Linux** you might need to install Python, C/C++ compiler or `make`.
 
+These are basically libraries handling images when they are uploaded.
+
 ### ImportError: No module named site
 If you see error `ImportError: No module named site` when doing `npm install/update`, unsetting these python variables might help:
 ```bash
