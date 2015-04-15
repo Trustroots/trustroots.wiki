@@ -1,4 +1,4 @@
-Our first (early 2015) way to structure tasks and attempt at project management.
+Our first (2015) way to structure tasks and attempt at project management.
 This will probably change and develop over time.
 
 ## Milestones
@@ -6,15 +6,15 @@ This will probably change and develop over time.
 We have the following milestones:
 
 * next up - rolling milestone for most urgent things
-* equinox - things that would be nice to have before Spring
-* hackercouch - topical milestone
+* soonish - things that would be nice to have before summer
 * long term future - less important or less urgent things
+* hackercouch - topical milestone
 
-It's probably good to keep a rolling short term milestone for stuff that *should* happen in the next week or two.
+It's probably good to keep a rolling short term milestone for stuff that *should* happen in the next two-three weeks.
 
 Then there should be a milestone for longer term things, e.g. every 3, 4 months.
 
-Hackercouch is an example of a topical milestone. 
+_Hackercouch_ is an example of a topical milestone. 
 
 The least urgent and least important stuff goes to *long term future*.
 
