@@ -14,5 +14,7 @@ Store possible services, examples, resources (e.g. blog posts) etc that don't fi
 * https://www.braintreepayments.com/
 * http://www.paypalobjects.com/webstatic/mktg/Nonprofit/NonProfitFAQ.pdf
 
+* https://cash.me/
+
 ## Bitcoins
 * http://bitcoin.stackexchange.com/questions/36899/whats-a-good-way-to-receive-donations
