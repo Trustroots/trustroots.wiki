@@ -111,6 +111,7 @@ passenger_pre_start https://www.trustroots.org/;
 - From Namecheap.com (Mikael's account)
 - See how to configure [[SSL-Certificate]].
 - piwik.trustroots.org cert is at Trustroots Namecheap account and Piwik is hosted by [Pierre](https://github.com/pierreozoux/), so that cert doesn't need to be at our servers.
+- [Check health](https://www.ssllabs.com/ssltest/analyze.html?d=trustroots.org)
 
 # Backups
 - Located at `/srv/backups/`
@@ -161,7 +162,7 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 # Piwik Analytics
 * [piwik.trustroots.org](https://piwik.trustroots.org)
 * SaaS hosted by [Pierre](https://github.com/pierreozoux/) from [Indiehosters](https://indiehosters.net/).
-* SSL cert at Trustroots Namecheap.com account
+* SSL cert at Trustroots Namecheap.com account ([check health](https://www.ssllabs.com/ssltest/analyze.html?d=piwik.trustroots.org)) 
 * Pierre is managing DNS for it (also at Namecheap.com).
 
 # People with rights to access the server, databases and statistics
