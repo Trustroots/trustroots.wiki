@@ -17,8 +17,9 @@ You can also inspect [Passenger's](https://www.phusionpassenger.com/) status wit
 * See [Mandrill](https://mandrillapp.com/) dashboard
 
 ## Uptime
-* Free [pingdom](https://www.pingdom.com/free/) account, will send emails if server is down.
+* Free [pingdom](https://www.pingdom.com/free/) account monitoring www.trustroots.org, will send emails if server is down.
 * Public status page at [status.trustroots.org](http://status.trustroots.org/)
+* Jetpack is monitoring ideas.trustroots.org (blog)
 
 ## Watchdog
 
