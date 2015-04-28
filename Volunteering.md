@@ -2,6 +2,8 @@
 
 We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
 
+[Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to help
+
 ## What can I do to help?
 
 ### Spread the word!
@@ -25,7 +27,6 @@ We still have to concentrate building more solid structure for volunteering. Ide
 ### Coders
 * See [[Development]]
 * Check [issues](https://github.com/Trustroots/trustroots/issues/)
-* [Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to help
 
 ### Other
 * We plan to set up a [legal organization](https://github.com/Trustroots/trustroots/wiki/Legal) (or merge into an existing org), hands on experience with this very welcome.
