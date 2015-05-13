@@ -2,7 +2,9 @@ _**WORK IN PROGRESS, gonna replace [previous one](https://www.trustroots.org/#!/
 
 ***
 
-Trustroots Foundation (_"Trustroots"_) will not monetize peoples’ willingness to help one another and will not use any of the data you provide for any purposes which are not necessary for operating the network. However, in order to be fully transparent about how we collect and use your data we have drafted the following privacy policy. Unlike many websites, Trustroots is NOT using this privacy policy to get your “agreement” to allow us to monetize your data. 
+The Trustroots Foundation ("_Trustroots_") is a non for profit organization with the aim of facilitating peoples’ willingness to help one another. Data collected will not be used for any purposes which are not necessary for operating the network. Monetization of data is not accepted in the Trustroots by laws.
+
+In order to be fully transparent about how we collect and use your data we have drafted the following privacy policy. The Trustroots Foundation uses this privacy policy to operate accordingly to our vision, mission and by laws.
 
 ### 1) Who we are 
 We believe that you are the owners of your data, however, under European law Trustroots is the “Data Controller” because we store your data and determine how it is used.
