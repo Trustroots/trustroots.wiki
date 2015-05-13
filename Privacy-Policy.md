@@ -7,7 +7,17 @@ Trustroots Foundation (_"Trustroots"_) will not monetize peoples’ willingness 
 ### 1) Who we are 
 We believe that you are the owners of your data, however, under European law Trustroots is the “Data Controller” because we store your data and determine how it is used.
 
- We are a network of developers and activists spread across the world, but our registered address is: `<ADDRESS>`.
+ We are a network of developers and activists spread across the world, but our registered address is:
+```
+Trustroots Foundation
+Carpenter Court
+1 Maple Road
+Bramhall
+Stockport
+CHESHIRE
+SK72DH
+United Kingdom
+```
 
 You can also [contact us](http://ideas.trustroots.org/contact/).
 
