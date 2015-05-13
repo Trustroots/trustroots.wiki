@@ -24,16 +24,18 @@ United Kingdom
 You can also [contact us](http://ideas.trustroots.org/contact/).
 
 #### Our server
-Our server, which stores your data, is securely hosted at [DigitalOcean](https://www.digitalocean.com/?refcode=6dc078966c9c) at the Netherlands and backed up hourly to [AWS](http://aws.amazon.com/).
+Our server, which stores your data, is securely hosted at [DigitalOcean](https://www.digitalocean.com/?refcode=6dc078966c9c) in the Netherlands and backed up hourly to [AWS](http://aws.amazon.com/).
+
+We may also make use of other servers in other countries. We strive to update this document in a timely manner accordingly.
 
 ### 2) What Data is Collected  Trust Roots collects the following data:
  The personal information you enter when you create your profile; including name, address, contact information `<fill up with the rest>`
 
- We collect information about the connections you make on Trust Roots, such as who you message. As more features are added to the site this type of data collection will increase.
+ We collect information about the connections you make on Trustroots.org, such as who you message. As more features are added to the site this type of data collection will increase.
 Usage data (`<explain a little more about what this is here if possible – it’s mentioned in the existing privacy policy>`)
 
 ### 3) How is your data used 
-All the data that Trustroots collects is a necessary for operating and populating the network and is used for this purpose. 
+All the data that Trustroots collects is necessary for operating and populating the network and is used for this purpose. 
 
 We will also use your contact information to contact you, but only for things about Trustroots, for example, to tell you that you have a new message on Trustroots. We will not use it for any other purposes or share it with others for any other purposes.
  We use your location information to show approximately where you are in the world and we show this on the Trustroots map. 
@@ -49,6 +51,11 @@ Usage data is used to monitor site and server performance and generate usage sta
 #### Google analytics and user statistics
 
 Trustroots uses [Google Analytics](https://www.google.com/analytics/) and [Piwik](https://piwik.org) hosted by [IndieHosters](https://indiehosters.net/) to collect usage statistics. We use [New Relic](http://newrelic.com/) to monitor site and server performance. No personal user data is sent or stored at these services.
+
+#### Trustroots API 
+
+We will have API functionality that will allow third parties to build functionality on top of the Trustroots network. If you want to use such 3rd party applications you will be specifically asked for permission by Trustroots to such a 3rd party application. No information will be shared without your explicit consent.
+
 
 **Opting out from third party data use:**
 
