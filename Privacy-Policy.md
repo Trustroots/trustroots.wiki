@@ -28,8 +28,8 @@ Our server, which stores your data, is securely hosted at [DigitalOcean](https:
 
 We may also make use of other servers in other countries. We strive to update this document in a timely manner accordingly.
 
-### 2) What Data is Collected  Trust Roots collects the following data:
- The personal information you enter when you create your profile; including name, address, contact information `<fill up with the rest>`
+### 2) What Data is Collected?   Trustroots collects the following data:
+ The personal information you enter when you create your profile; including name, address, contact information, phone number, location, `<fill up with the rest>`
 
  We collect information about the connections you make on Trustroots.org, such as who you message. As more features are added to the site this type of data collection will increase.
 Usage data (`<explain a little more about what this is here if possible – it’s mentioned in the existing privacy policy>`)
