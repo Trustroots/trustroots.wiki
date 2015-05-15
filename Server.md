@@ -25,6 +25,9 @@ server {
     server_name trustroots.org;
     return 301 https://www.trustroots.org$request_uri;
 
+    # Don't disclose server version
+    server_tokens off;
+
     # SSL certs
     ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
     ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
@@ -67,6 +70,9 @@ server {
     # specified in the “Content-Length” request header field
     client_max_body_size 10M;
 
+    # Don't disclose server version
+    server_tokens off;
+
     # Enable Passenger
     # https://www.phusionpassenger.com/
     passenger_app_root /srv/trustroots;
@@ -76,6 +82,7 @@ server {
     passenger_user www-data;
     passenger_app_env production;
     passenger_set_cgi_param _PASSENGER_NODE_CONTROL_SERVER 1;
+    passenger_show_version_in_header off;
 
     # Sticky sessions are required for long polling support (socket.io)
     passenger_sticky_sessions on;
