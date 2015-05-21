@@ -10,15 +10,6 @@ Usage:
 <div tr-avatar data-username="username"></div>
 ```
 
-## trUserBadge
-Badge with username and avatar. Links to user's profile.
-Pass user object for it.
-
-Usage:
-```html
-<div tr-user-badge data-user="user"></div>
-```
-
 ## trMonkeybox
 A big panel with username, avatar and other info about user. Links to user's profile.
 Pass user object for it.
@@ -50,11 +41,7 @@ You can use other message types:
 * `danger`: an error has happened or a dangerous situation has been detected.
 * `success`: everything went as expected.
 
-`flashTimeout` is defined at [core config](https://github.com/Trustroots/trustroots/blob/master/public/modules/core/config/core.client.config.js#L8-L9) and is currently 6 seconds. For long messages or errors you might want to put something like 10-15 seconds. To avoid JSHint complaining about not defined variable, you might want to add this at the top of your controller file:
-```
-/* This declares to JSHint that these are global variables: */
-/*global flashTimeout:false */
-```
+`flashTimeout` is defined at [settings service](https://github.com/Trustroots/trustroots/blob/master/modules/core/client/services/settings.client.service.js#L15) and is currently 6 seconds. For long messages or errors you might want to put something like 10-15 seconds.
 
 If you don't define timeout, message will stay there until next `$state` change and user can dismiss it by clicking small X icon in it.
 
