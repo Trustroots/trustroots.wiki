@@ -25,12 +25,12 @@ You might want to read the [folder structure](http://meanjs.org/docs.html#folder
     * `modules/core/client/app`
     * `modules/core/client/app/less` contains the site wide style variables and `application.less` file which includes rest of the modules.
     * `/less` is where you'll find **CSS styles** in [LESS format](http://lesscss.org/). Each module should have .less file with the module name, which then includes rest of the less files from the same folder. E.g.: `modules/core/client/app/less/application.less` includes `modules/messages/client/app/less/messages.less` which then includes `inbox.less` and `thread.less` from the same directory.
-    * `/views` is where you'll find **templates**
-    * `/services` is where you'll find [Angular **services**](https://docs.angularjs.org/guide/services), mostly for connecting to REST API points
-    * `/config` contains the **client side** routes and other configs
-    * `/directives` contains the Angular directives
-    * `/controllers` contains the angular **client side** controllers
-* `config/` ta-da, configs!
+    * `/views` is where you'll find templates
+    * `/services` is where you'll find [Angular service](https://docs.angularjs.org/guide/services), mostly for connecting to REST API points
+    * `/config` contains the client side routes and other configs
+    * `/directives` contains the [Angular directives](https://docs.angularjs.org/guide/directive)
+    * `/controllers` contains the angular client side [controllers](https://docs.angularjs.org/guide/controller)
+* `config/` ta-da, configs! Server side.
   * `/assets` Defines paths for assets (serverside JS, frontend CSS/JS/LESS, lib files etc) 
   * `/lib/env` primary config files. Don't modify anything else here except `local.js`.
   * `/lib/env/local.js` file overriding other `env/*` files. Put here your adjustments you don't want have publicly at the repo (it's git-ignored).
