@@ -1,6 +1,6 @@
 # Trustroots Angular Directives
 
-Always prefix directive with "tr", eg. [`/public/modules/users/directives/tr-avatar.client.directive.js`](https://github.com/Trustroots/trustroots/blob/master/public/modules/users/directives/tr-avatar.client.directive.js). Place directive views under module's `/views/` folder, for example [`/public/modules/users/views/directives/tr-monkeybox.client.view.html`](https://github.com/Trustroots/trustroots/blob/master/public/modules/users/views/directives/tr-monkeybox.client.view.html).
+Always prefix directive with "tr", eg. [`/modules/users/client/directives/tr-avatar.client.directive.js`](https://github.com/Trustroots/trustroots/blob/master/modules/users/client/directives/tr-avatar.client.directive.js). Place directive views under module's `/views/` folder, for example [`/modules/users/client/views/directives/tr-monkeybox.client.view.html`](https://github.com/Trustroots/trustroots/blob/master/modules/users/client/views/directives/tr-monkeybox.client.view.html).
 
 ## trAvatar
 User's avatar. Links to user's profile.
