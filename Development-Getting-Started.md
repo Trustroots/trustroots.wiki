@@ -13,29 +13,31 @@ Trustroots is built on MEAN. They have [great documentation](http://meanjs.org/d
 
 You might want to read the [folder structure](http://meanjs.org/docs.html#folder-structure) to get a handle on how things are laid out. A quick summary:
 
-* `app/` contains all the backend, server side stuff
-  * `app/models` defines the [Mongoose](http://mongoosejs.com/) models. There are only a few, so it might be worth scanning them to understand the data model. For in depth description, see [[database]].
-  * `app/controllers` as you'd expect, Express controllers live here.
-  * `app/routes` links url paths to controllers
-  * `app/tests` defines tests run server side
-  * `app/views` contains email templates and initial rendered index.html
-  * `app/jobs` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (~cron) jobs (see config/agenda.js for more)
-* `public/` contains all the client side stuff
-  * `public/modules` contains one folder for each "component" of the site, this is where most of the interesting client side stuff lives
-    * `public/modules/*/less` is where you'll find **styles**
-    * `public/modules/*/views` is where you'll find **templates**
-    * `public/modules/*/services` is where you'll find [Angular **services**](https://docs.angularjs.org/guide/services), mostly for connecting to REST API points
-    * `public/modules/*/config` contains the **client side** routes and other configs
-    * `public/modules/*/controllers` contains the angular **client side** controllers
-  * `public/less` contains the site wide style variables
+* `modules/` contains one folder for each "component" of the site, this is where most of the interesting stuff lives
+* `modules/**/server/` contains all the backend, server side stuff
+  * `modules/**/server/models` defines the [Mongoose](http://mongoosejs.com/) models. There are only a few, so it might be worth scanning them to understand the data model. For in depth description, see [[database]].
+  * `modules/**/server/controllers` as you'd expect, Express controllers live here.
+  * `modules/**/server/routes` links url paths to controllers
+  * `modules/**/server/tests` defines tests run server side
+  * `modules/**/server/jobs` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (~cron) jobs (see config/lib/agenda.js for more)
+  * `modules/core/server/views` contains email templates and initial rendered index.html
+* `modules/**/client/` contains all the client side stuff
+    * `modules/core/client/app`
+    * `modules/core/client/app/less` contains the site wide style variables and `application.less` file which includes rest of the modules.
+    * `modules/**/client/less` is where you'll find **CSS styles** in [LESS format](http://lesscss.org/). Each module should have .less file with the module name, which then includes rest of the less files from the same folder. E.g.: `modules/core/client/app/less/application.less` includes `modules/messages/client/app/less/messages.less` which then includes `inbox.less` and `thread.less` from the same directory.
+    * `modules/**/client/views` is where you'll find **templates**
+    * `modules/**/client/services` is where you'll find [Angular **services**](https://docs.angularjs.org/guide/services), mostly for connecting to REST API points
+    * `modules/**/client*/config` contains the **client side** routes and other configs
+    * `modules/**/client*/directives` contains the Angular directives
+    * `modules/**/client*/controllers` contains the angular **client side** controllers
 * `config/` ta-da, configs!
-  * `config/agenda.js` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (kinda like cron)
-  * `config/passport.js` [PassportJS](http://passportjs.org/)
-  * `config/env` primary config files
-  * `config/secret` files overriding /env files, put here your adjustments you don't want have publicly at the repo.
-  * `config/strategies` PassportJS files (yeah not strictly configs...)
+  * `config/assets/` Defines paths for assets (serverside JS, frontend CSS/JS/LESS, lib files etc) 
+  * `config/lib/agenda.js` [Agenda](https://www.npmjs.com/package/agenda) job scheduler (kinda like cron)
+  * `config/lib/env` primary config files. Don't modify anything else here except `local.js`.
+  * `config/lib/env/local.js` file overriding other `env/*` files. Put here your adjustments you don't want have publicly at the repo (it's git-ignored).
 * `bower.js` frontend packages, managed with [Bower](http://bower.io/)
 * `package.js` backend packages, managed with [NPM](https://www.npmjs.com/)
+* `fontello.conf.js` config for icon font. Drag it to [Fontello](http://fontello.com/) to edit.
 
 
 ## Get stuck in
