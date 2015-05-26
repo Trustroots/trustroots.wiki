@@ -2,7 +2,7 @@
 
 We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
 
-[Contact us](https://github.com/Trustroots/trustroots#development) if you'd like to help
+[Contact us](https://www.trustroots.org/#!/contact) if you'd like to help.
 
 ## What can I do to help?
 
