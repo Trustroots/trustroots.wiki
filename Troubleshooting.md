@@ -23,6 +23,9 @@ unset PYTHONHOME
 ### No CSS/JS assets
 Make sure you have [Bower](http://bower.io/) installed and then run `bower install`.
 
+### No icons
+Run `grunt fontello`.
+
 ### Error at signup
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
 
