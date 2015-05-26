@@ -70,6 +70,6 @@ Convention is as follows:
 We have a free [automate account](https://www.browserstack.com/automate) with Browserstack - this is free for open source project. This makes it very easy for us to test the project on tons of different browsers on various platforms, including [MSIE](https://github.com/Trustroots/trustroots/issues/45).
 
 ## Documentation
-Refer to [[README.md]] how to generate docs.
+Refer to [readme](https://github.com/Trustroots/trustroots/blob/master/README.md#documentation) how to generate docs.
 
 To edit API docs, use [Swagger editor](http://editor.swagger.io/). Import `./public/developers/swagger.json`, do your changes and export over the same file.
