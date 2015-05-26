@@ -9,10 +9,9 @@ We still have to concentrate building more solid structure for volunteering. Ide
 ### Spread the word!
 * Tell your friends
 * Spread it on social media
-* Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots)
+* Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots), [+Google](https://plus.google.com/+TrustrootsOrg)
 * Write a blog post on your blog (and let us know so that we can share it forward!)
 * [[Photos]] you can use
-
 
 ### Test the website
 * Use the website: travel and find and contact hosts
@@ -29,7 +28,6 @@ We still have to concentrate building more solid structure for volunteering. Ide
 * Check [issues](https://github.com/Trustroots/trustroots/issues/)
 
 ### Other
-* We plan to set up a [legal organization](https://github.com/Trustroots/trustroots/wiki/Legal) (or merge into an existing org), hands on experience with this very welcome.
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
 * You're welcome to suggest other things.
 
