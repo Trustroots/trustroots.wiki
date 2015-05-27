@@ -72,4 +72,4 @@ We have a free [automate account](https://www.browserstack.com/automate) with Br
 ## Documentation
 Refer to [readme](https://github.com/Trustroots/trustroots/blob/master/README.md#documentation) how to generate docs.
 
-To edit API docs, use [Swagger editor](http://editor.swagger.io/). Import `./public/developers/swagger.json`, do your changes and export over the same file.
+To edit API docs, use [Swagger editor](http://editor.swagger.io/). Import `./public/developers/swagger.yaml`, do your changes and export to `./public/developers/swagger.json`.
