@@ -4,9 +4,10 @@ This is how to configure production server.
 
 # Nginx
 
+* Nginx v1.6.x
 * Redirect port 80 to 443.
 * Redirect non-www to www.
-* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/) v5.
+* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/) v5.x [Installation instructions](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
 * Serve /public/ directly with Nginx (without NodeJS in between).
 
 Make sure `/etc/nginx/nginx.conf` has these:
@@ -166,7 +167,7 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 ```
 
 # Database
-* Install & setup [MongoDB](http://www.mongodb.org/)
+* Install & setup [MongoDB](http://www.mongodb.org/) v2.x
 
 # Swap
 * Follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04)
