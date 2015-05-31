@@ -6,8 +6,16 @@ This is how to configure production server.
 
 * Redirect port 80 to 443.
 * Redirect non-www to www.
-* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/).
+* Proxy traffic to port 3000 (NodeJS app) with [Passenger](https://www.phusionpassenger.com/) v5.
 * Serve /public/ directly with Nginx (without NodeJS in between).
+
+Make sure `/etc/nginx/nginx.conf` has these:
+```
+passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
+# passenger_ruby /usr/bin/passenger_free_ruby;
+passenger_nodejs /usr/local/bin/node;
+passenger_show_version_in_header off;
+```
 
 File `/etc/nginx/sites-enabled/trustroots_org.conf`:
 
@@ -81,8 +89,6 @@ server {
     passenger_startup_file server.js;
     passenger_user www-data;
     passenger_app_env production;
-    passenger_set_cgi_param _PASSENGER_NODE_CONTROL_SERVER 1;
-    passenger_show_version_in_header off;
 
     # Sticky sessions are required for long polling support (socket.io)
     passenger_sticky_sessions on;
@@ -113,6 +119,8 @@ server {
 
 passenger_pre_start https://www.trustroots.org/;
 ```
+
+Test configuration by running `sudo nginx -t` and start/stop/restart nginx by `sudo service nginx {start|stop|restart|reload|force-reload|status|configtest|rotate|upgrade}`
 
 # SSL
 - From Namecheap.com (Mikael's account)
