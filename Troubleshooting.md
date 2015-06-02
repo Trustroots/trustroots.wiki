@@ -38,3 +38,6 @@ Try to run migration script by typing `migrate`. If this doesn't work, install m
 
 ### Migration script says "SyntaxError: Unexpected end of input"
 Might be caused by `migrations/.migrate` file. Try removing/renaming it.
+
+### Phusion Passenger: "Disconnecting client with error: client socket write error: Broken pipe (errno=32)"
+[You can ignore this.](http://stackoverflow.com/a/29004608)
