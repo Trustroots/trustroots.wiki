@@ -40,21 +40,17 @@ server {
     # SSL certs
     ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
     ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
-
     ssl_session_timeout 5m;
     ssl_session_cache shared:SSL:50m;
 
     # Diffie-Hellman parameter for DHE ciphersuites, recommended 2048 bits
     #ssl_dhparam /etc/ssl/certs/trustroots_org_dhparam.pem;
-
-    # intermediate configuration. tweak to your needs.
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
     ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:kEDH+AESGCM:ECDHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-ECDSA-AES256-SHA:DHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA256:DHE-RSA-AES256-SHA256:DHE-DSS-AES256-SHA:DHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
     ssl_prefer_server_ciphers on;
 
     # HSTS
     add_header Strict-Transport-Security max-age=15768000;
-
 }
 
 # - Enable SSL
@@ -84,29 +80,25 @@ server {
 
     # Enable Passenger
     # https://www.phusionpassenger.com/
-    passenger_app_root /srv/trustroots;
     passenger_enabled on;
     passenger_app_type node;
+    passenger_app_env production;
+    passenger_app_root /srv/trustroots;
     passenger_startup_file server.js;
     passenger_user www-data;
-    passenger_app_env production;
+    passenger_min_instances 1;
 
     # Sticky sessions are required for long polling support (socket.io)
     passenger_sticky_sessions on;
-    passenger_min_instances 1;
 
     # Turn friendly error pages off for production
     passenger_friendly_error_pages off;
 
-
     # SSL certs
     ssl_certificate /etc/nginx/ssl/trustroots_org.cer;
     ssl_certificate_key /etc/nginx/ssl/trustroots_org_key.pem;
-
     ssl_session_timeout 5m;
     ssl_session_cache shared:SSL:50m;
-
-    # intermediate configuration. tweak to your needs.
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
     ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
     ssl_prefer_server_ciphers on;
@@ -115,6 +107,8 @@ server {
     add_header Strict-Transport-Security max-age=15768000;
 
     # Static files
+    # To stop Nginx serving static files, set root to a
+    # nonexistent directory, like this: root /nowhere;
     root /srv/trustroots/public;
 }
 
