@@ -19,5 +19,5 @@ Store possible _future_ services, examples, resources (e.g. blog posts) etc that
 ## Bitcoins
 * http://bitcoin.stackexchange.com/questions/36899/whats-a-good-way-to-receive-donations
 
-## Interesting data sources
+# Interesting data sources
 * https://www.google.com/maps/d/u/0/viewer?mid=zCUrDZ_sv7Fw.k9HCrqv3hIVA&hl=fr&usp=sharing (in French and a lot in France)
