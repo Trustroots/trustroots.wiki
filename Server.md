@@ -170,7 +170,9 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 * Set `vfs_cache_pressure` to 50
 
 # Logs
-Setup [PaperTrail](https://papertrailapp.com/systems/setup).
+* Setup [PaperTrail](https://papertrailapp.com/systems/setup).
+* Setup [remote logging](http://help.papertrailapp.com/kb/configuration/configuring-centralized-logging-from-text-log-files-in-unix/) with [remote_syslog](https://github.com/papertrail/remote_syslog2). 
+* Init remote_syslog at start with Cron, run `sudo crontab -e` and add `@reboot remote_syslog` there.
 
 # Piwik Analytics
 * [piwik.trustroots.org](https://piwik.trustroots.org)
