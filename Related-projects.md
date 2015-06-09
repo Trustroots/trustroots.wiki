@@ -1,11 +1,11 @@
-Please add projects that focus on free software and real life sharing.
+Projects that focus on free software and real life sharing.
 
-## Our other projects
-* [Hitchwiki](http://hitchwiki.org)
-* [Trashwiki](http://trashwiki.org)
-* [Nomadwiki](http://nomadwiki.org)
+## Our own projects
+* [Hitchwiki](http://hitchwiki.org/)
+* [Trashwiki](http://trashwiki.org/)
+* [Nomadwiki](http://nomadwiki.org/)
 
-## Hospex
+## Hospex friends
 * [BeWelcome](https://www.bewelcome.org/) free software non profit democratic hospitality exchange
 * [Nomadnetwork](http://nomadnetwork.org)
 * [Warmshowers](http://warmshowers.org)
@@ -16,10 +16,11 @@ Please add projects that focus on free software and real life sharing.
 * [Hackercouch](https://github.com/jancborchardt/hackercouch)
 
 ## Sharing
+* [RoamALot](https://www.roamalot.com/)
 * [BorrowMyBike](http://www.borrowmybike.org)
 
-## F/OSS Administration/funds
-* [Snowdrift](https://snowdrift.coop/) - patronage system funding freely-licensed works
-* [NLnet Foundation](https://nlnet.nl)
-* [BountySource](https://www.bountysource.com/teams/trustroots)
-* [GratiPay](https://gratipay.com/for/trustroots/)
+# Other projects "outside this list"
+* http://findanomad.com/  
+* http://where-my-nomads.at/
+* http://www.backpackclub.org/
+* https://www.horizonapp.co/
