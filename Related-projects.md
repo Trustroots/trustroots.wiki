@@ -34,3 +34,4 @@ Projects that focus on free software and real life sharing.
 * http://www.sustainablecouch.org/
 * http://www.staydu.com/
 * http://thereiam.org/
+* http://nomad.network/
