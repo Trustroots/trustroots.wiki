@@ -19,5 +19,11 @@ Store possible _future_ services, examples, resources (e.g. blog posts) etc that
 ## Bitcoins
 * http://bitcoin.stackexchange.com/questions/36899/whats-a-good-way-to-receive-donations
 
+## F/OSS Administration/funds
+* [Snowdrift](https://snowdrift.coop/) - patronage system funding freely-licensed works
+* [NLnet Foundation](https://nlnet.nl)
+* [BountySource](https://www.bountysource.com/teams/trustroots)
+* [GratiPay](https://gratipay.com/for/trustroots/)
+
 # Interesting data sources
 * https://www.google.com/maps/d/u/0/viewer?mid=zCUrDZ_sv7Fw.k9HCrqv3hIVA&hl=fr&usp=sharing (in French and a lot in France)
