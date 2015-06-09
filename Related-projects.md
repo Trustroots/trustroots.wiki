@@ -1,11 +1,10 @@
-Projects that focus on free software and real life sharing.
-
 ## Our own projects
 * [Hitchwiki](http://hitchwiki.org/)
 * [Trashwiki](http://trashwiki.org/)
 * [Nomadwiki](http://nomadwiki.org/)
 
 ## Hospex friends
+Projects that focus on free software and real life sharing.
 * [BeWelcome](https://www.bewelcome.org/) free software non profit democratic hospitality exchange
 * [Nomadnetwork](http://nomadnetwork.org)
 * [Warmshowers](http://warmshowers.org)
