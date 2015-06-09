@@ -169,6 +169,9 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 * Set `vm.swappiness` to 30
 * Set `vfs_cache_pressure` to 50
 
+# Logs
+Setup [PaperTrail](https://papertrailapp.com/systems/setup).
+
 # Piwik Analytics
 * [piwik.trustroots.org](https://piwik.trustroots.org)
 * SaaS hosted by [Pierre](https://github.com/pierreozoux/) from [Indiehosters](https://indiehosters.net/).
