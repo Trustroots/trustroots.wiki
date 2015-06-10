@@ -16,7 +16,6 @@ You can also inspect [Passenger's](https://www.phusionpassenger.com/) status wit
 
 ## Visitor count/flow
 * See: <https://github.com/Trustroots/trustroots/issues/9>
-* Now GA — looking into Piwik for future
 
 ## Emails
 * See [Mandrill](https://mandrillapp.com/) dashboard
