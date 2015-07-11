@@ -8,9 +8,17 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [Wesley Stanford](http://instagram.com/dualhorizons/) ([Dualhorizons](http://www.dualhorizons.blogspot.co.uk/))
 * [Michele](https://500px.com/mcolombo) ([contact](http://about.me/amcolombo))
 * [Andrea](https://www.flickr.com/photos/andreanieblas/sets/72157651420097125/) ([contact](https://www.trustroots.org/#!/profile/alenieblas))
+* [Jess Hunt](https://instagram.com/fortysixxandtwo)
+
+##### Submission threads at FB:
+* [Nomads page](https://www.facebook.com/groups/FREE.NOMADS/permalink/1653754038169644/]
+* [HW page](https://www.facebook.com/Hitchwiki/photos/a.154040317968626.29310.133644853341506/964500963589220/?type=1&theater)
+* [TR page](https://www.facebook.com/trustroots.org/photos/a.433672670113514.1073741830.294353200712129/493663354114445/?type=1&theater)
+* [Hitchgathering group](https://www.facebook.com/groups/hitchgathering/permalink/1125122384167993/)
 
 ### I found these photos, they'd be great, but please ask them first:
 * [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
+* [MadeByFinn](http://www.madebyfinn.com/)
 
 ## Photos from other sources
 * Flickr has [quite a lot of Creative Commons media](https://www.flickr.com/search/?text=hitchhiking&sort=relevance&license=1%2C2%2C3%2C4%2C5%2C6)
@@ -18,13 +26,12 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [Hitchwiki](http://hitchwiki.org/en/Press_images) has a press image section as well with related images from the community.
 
 ## Adding photos
-* Add photos to [/public/modules/core/img/board](https://github.com/Trustroots/trustroots/tree/master/public/modules/core/img/board) directory and [board.less](https://github.com/Trustroots/trustroots/blob/master/public/modules/core/less/board.less#L81-L85).
-* We credit photographers at the footer. Make sure [this controller](https://github.com/Trustroots/trustroots/blob/master/public/modules/core/controllers/footer.client.controller.js#L10-L12) is up to date.
+* Add photos to [board.less](https://github.com/Trustroots/trustroots/blob/master/modules/core/client/less/board.less#L87-L89).
+* We credit photographers at the footer. Make sure [footer controller](https://github.com/Trustroots/trustroots/blob/master/modules/core/client/controllers/footer.client.controller.js#L12) is up to date.
 * At the [blog](http://ideas.trustroots.org]) you can add credits to the caption or at the end of the article. Example:
 ```html
 <small>By <a href="http://example.tld/">Joe Doe</a>, <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons</a></small>
 ```
 
 ## Other material
-* [Badge](https://www.trustroots.org/modules/core/img/og_image.jpg) or [logos](https://github.com/Trustroots/trustroots/tree/master/public/modules/core/img/logo)
-* TODO: take screenshots of Trustroots pages
+See [media](https://github.com/trustroots/media) repository for logos, screenshots etc.
