@@ -9,6 +9,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [Michele](https://500px.com/mcolombo) ([contact](http://about.me/amcolombo))
 * [Andrea](https://www.flickr.com/photos/andreanieblas/sets/72157651420097125/) ([contact](https://www.trustroots.org/#!/profile/alenieblas))
 * [Jess Hunt](https://instagram.com/fortysixxandtwo)
+* [@thetravellersjournal](https://instagram.com/thetravellersjournal/)
 
 ##### Submission threads at FB:
 * [Nomads page](https://www.facebook.com/groups/FREE.NOMADS/permalink/1653754038169644/)
