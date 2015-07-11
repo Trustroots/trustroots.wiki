@@ -11,7 +11,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [Jess Hunt](https://instagram.com/fortysixxandtwo)
 
 ##### Submission threads at FB:
-* [Nomads page](https://www.facebook.com/groups/FREE.NOMADS/permalink/1653754038169644/]
+* [Nomads page](https://www.facebook.com/groups/FREE.NOMADS/permalink/1653754038169644/)
 * [HW page](https://www.facebook.com/Hitchwiki/photos/a.154040317968626.29310.133644853341506/964500963589220/?type=1&theater)
 * [TR page](https://www.facebook.com/trustroots.org/photos/a.433672670113514.1073741830.294353200712129/493663354114445/?type=1&theater)
 * [Hitchgathering group](https://www.facebook.com/groups/hitchgathering/permalink/1125122384167993/)
