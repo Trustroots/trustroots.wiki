@@ -17,7 +17,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [TR page](https://www.facebook.com/trustroots.org/photos/a.433672670113514.1073741830.294353200712129/493663354114445/?type=1&theater)
 * [Hitchgathering group](https://www.facebook.com/groups/hitchgathering/permalink/1125122384167993/)
 
-### I found these photos, they'd be great, but please ask them first:
+### I found these photos, they'd be great, but haven't asked them yet:
 * [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
 * [MadeByFinn](http://www.madebyfinn.com/)
 * [Matthew R. Thornton](http://www.matthewrthornton.com/)
