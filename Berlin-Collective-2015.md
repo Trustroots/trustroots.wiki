@@ -4,4 +4,4 @@ http://ideas.trustroots.org/2015/07/30/first-trustroots-collective-berlin-2015/
 
 @chmac @guaka @simison @Tartesos @Natttalia
 
-you? add yourself here!
+Wanna join? Add yourself here and/or [contact us](http://ideas.trustroots.org/contact/).
