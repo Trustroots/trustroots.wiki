@@ -8,6 +8,9 @@ See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) 
 * It would be good if you'd get familiar with the code base with smaller tasks, see [easy](https://github.com/Trustroots/trustroots/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy) tag for those. Ask us for guidance and we'll help.
 * We're looking forward to work with proactive, talented hackers! :-) It's easier to work with people who can commit for longer term, who are proactive and can work independently. [Kudos!](https://github.com/Trustroots/trustroots/blob/master/public/humans.txt)
 
+We're trying waffle.io to get an overview of issues:
+[![Stories in Ready](https://badge.waffle.io/Trustroots/trustroots.png?label=ready&title=Ready)](https://waffle.io/Trustroots/trustroots)
+
 # How to write code
 * Install [EditorConfig](http://editorconfig.org/) to your IDE if possible
 * We're aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet) and [discussing about dev/staging](https://github.com/Trustroots/trustroots/issues/117)
