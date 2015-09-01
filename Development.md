@@ -69,10 +69,33 @@ Convention is as follows:
 * `/messages` route name `messages`
 * `/messages/:userId` route name `messagesThread` - deviates because it is `userId` not `messageId`
 
-## Browserstack
-We have a free [automate account](https://www.browserstack.com/automate) with Browserstack - this is free for open source project. This makes it very easy for us to test the project on tons of different browsers on various platforms, including [MSIE](https://github.com/Trustroots/trustroots/issues/45).
+## Testing
+
+#### Strategy:
+##### CI setup
+Slowly getting there. Any help/experiences appreciated! [#228](https://github.com/Trustroots/trustroots/issues/228) 
+##### End-to-end tests with Selenium
+We have a free [Automate account](https://www.browserstack.com/automate) with Browserstack ([#199](https://github.com/Trustroots/trustroots/issues/199), [blog](http://ideas.trustroots.org/2015/04/07/selenium-browserstack-testing/)) — this is offered to us for free since we're an open source project. This makes it very easy for us to test the project on tons of different browsers on various platforms, including [MSIE](https://github.com/Trustroots/trustroots/issues/45).
+
+Written in Python, using Selenium ([#225](https://github.com/Trustroots/trustroots/issues/225)).
+
+##### Unit tests
+...mainly to test Mongo models ([example](https://github.com/Trustroots/trustroots/blob/master/modules/users/tests/server/user.server.model.tests.js)).
+
+...as well some critical bits of Angular frontend ([example](https://github.com/Trustroots/trustroots/blob/master/modules/users/tests/client/password.client.controller.tests.js)).
+
+##### Integration tests
+... mainly for the API routes ([example](https://github.com/Trustroots/trustroots/blob/master/modules/messages/tests/server/message.server.routes.tests.js)).
+
+#### Run tests
+* `grunt test` for everything,
+* `grunt test:server` for Mocha tests,
+* `grunt test:client` for testing Karma-unit tests and 
+* `grunt test:selenium` to run Selenium tests. Requires Python. Make sure Trustroots is running already as this task won't spin it up first. This task isn't included in the main test task. If you want to pass custom domain to test for Selenium you can do so by running: `python ./scripts/selenium/test.py http://dev.trustroots.org/`
 
 ## Documentation
+Documents our internal API end points. Great help for writing integration tests.
+
 Refer to [readme](https://github.com/Trustroots/trustroots/blob/master/README.md#documentation) how to generate docs.
 
 To edit API docs, use [Swagger editor](http://editor.swagger.io/). Import `./public/developers/swagger.yaml`, do your changes and export to `./public/developers/swagger.json`.
