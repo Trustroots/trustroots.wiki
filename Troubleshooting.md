@@ -24,7 +24,9 @@ unset PYTHONHOME
 Make sure you have [Bower](http://bower.io/) installed and then run `bower install`.
 
 ### No icons
-Run `grunt fontello`.
+- You need to be connected to the internet
+- Make sure you have [fontello-cli](https://github.com/paulyoung/fontello-cli) installed: `npm i -g fontello-cli`
+- Run `grunt fontello`
 
 ### Error at signup
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
