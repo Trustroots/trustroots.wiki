@@ -28,6 +28,24 @@ Make sure you have [Bower](http://bower.io/) installed and then run `bower insta
 - Make sure you have [fontello-cli](https://github.com/paulyoung/fontello-cli) installed: `npm i -g fontello-cli`
 - Run `grunt fontello`
 
+### Fontello-cli yields error
+```
+events.js:85
+      throw er; // Unhandled 'error' event
+            ^
+Error: invalid distance too far back
+    at Zlib._handle.onerror (zlib.js:366:17)
+Warning: Command failed: /bin/sh -c fontello-cli install --config ./fontello.conf.json --css ./public/lib/fontello/css --font ./public/lib/fontello/fonts
+util.print: Use console.log instead
+events.js:85
+      throw er; // Unhandled 'error' event
+            ^
+Error: invalid distance too far back
+    at Zlib._handle.onerror (zlib.js:366:17)
+ Use --force to continue.
+```
+Just re-run `grunt fontello`, usually works. Make sure your internet connection is okay.
+
 ### Error at signup
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
 
