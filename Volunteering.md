@@ -7,6 +7,8 @@ We still have to concentrate building more solid structure for volunteering. Ide
 ## What can I do to help?
 
 ### Spread the word!
+Honestly, the biggest thing that helps us is helping more people find out about Trustroots!
+
 * Tell your friends
 * Spread it on social media
 * Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots), [+Google](https://plus.google.com/+TrustrootsOrg)
