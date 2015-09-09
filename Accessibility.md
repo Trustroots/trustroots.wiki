@@ -47,5 +47,5 @@ There is work going on a large rewrite of everything, it would be good to get le
 
 
 ## Links
-* a readable [http://www.evengrounds.com/wcag-tutorial WCAG tutorial]
-* [http://a11yproject.com/ a11yproject]  Simple articles and nice resources
+* a readable [WCAG tutorial](http://www.evengrounds.com/wcag-tutorial)
+* [a11yproject](http://a11yproject.com/)  Simple articles and nice resources
