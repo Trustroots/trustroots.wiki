@@ -18,7 +18,7 @@ passenger_nodejs /usr/local/bin/node;
 passenger_show_version_in_header off;
 ```
 
-##### `/etc/nginx/sites-enabled/trustroots_org.conf`:
+##### /etc/nginx/sites-enabled/trustroots_org.conf
 ```
 # TRUSTROOTS.ORG
 #
@@ -117,7 +117,7 @@ server {
 passenger_pre_start https://www.trustroots.org/;
 ```
 
-##### `/etc/nginx/sites-available/maintenance.conf`:
+##### /etc/nginx/sites-available/maintenance.conf
 ```
 # Maintenance mode for everyone else except one IP:
 set $maintenance 0;
