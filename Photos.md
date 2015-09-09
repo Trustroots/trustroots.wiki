@@ -21,6 +21,7 @@ Trustroots needs fresh photos every now and then. Would be great if you could **
 * [Vagabundus](http://vagabundus.net/#/galleries) ([blog](http://vagabundus.net/blog/))
 * [MadeByFinn](http://www.madebyfinn.com/)
 * [Matthew R. Thornton](http://www.matthewrthornton.com/)
+* https://www.facebook.com/groups/FREE.NOMADS/permalink/1674692949409086/
 
 ## Photos from other sources
 * Flickr has [quite a lot of Creative Commons media](https://www.flickr.com/search/?text=hitchhiking&sort=relevance&license=1%2C2%2C3%2C4%2C5%2C6)
