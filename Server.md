@@ -71,6 +71,9 @@ server {
       rewrite ^ https://www.trustroots.org$request_uri? permanent;
     }
 
+    # Maintenance mode
+    include /etc/nginx/sites-available/maintenance.conf;
+
     # Maximum allowed size of the client request body, 
     # specified in the “Content-Length” request header field
     client_max_body_size 10M;
