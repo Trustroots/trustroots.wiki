@@ -17,9 +17,7 @@ Level AA: a very good level of accessibility.
 Level AAA: very meticulous.
 
 
-Trustroots should first get level A compliance, then work on AA and keep AA. AAA is probably a bit too far stretched. The current system, Rox is outdated so we can only patch up basic functionality so that our blind users can still use basic functionality of the site, which might be level A compliance.
-
-There is work going on a large rewrite of everything, it would be good to get level AA compliance right from the start. On this page we should create an overview of what this implies.  It's probably mainly a front-end issue though if there are back-end consequences we should work these out as soon as possible.
+Trustroots should first get level A compliance, then work on AA and keep AA. AAA is probably a bit too far stretched.
 
 ## WCAG: four principles
 
