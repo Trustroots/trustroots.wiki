@@ -18,8 +18,7 @@ passenger_nodejs /usr/local/bin/node;
 passenger_show_version_in_header off;
 ```
 
-File `/etc/nginx/sites-enabled/trustroots_org.conf`:
-
+##### `/etc/nginx/sites-enabled/trustroots_org.conf`:
 ```
 # TRUSTROOTS.ORG
 #
@@ -72,7 +71,7 @@ server {
     }
 
     # Maintenance mode
-    include /etc/nginx/sites-available/maintenance.conf;
+    #include /etc/nginx/sites-available/maintenance.conf;
 
     # Maximum allowed size of the client request body, 
     # specified in the “Content-Length” request header field
@@ -116,6 +115,47 @@ server {
 }
 
 passenger_pre_start https://www.trustroots.org/;
+```
+
+##### `/etc/nginx/sites-available/maintenance.conf`:
+```
+# Maintenance mode for everyone else except one IP:
+set $maintenance 0;
+if ($remote_addr != YOUR_WHITELISTED_IP) {
+    set $maintenance 1;
+}
+if ($request_uri != "/maintenance") {
+    set $maintenance "${maintenance}2";
+}
+if ($request_uri != "/maintenance.svg") {
+    set $maintenance "${maintenance}3";
+}
+if ($request_uri != "/robots.txt") {
+    set $maintenance "${maintenance}4";
+}
+if ($request_uri != "/favicon.ico") {
+    set $maintenance "${maintenance}5";
+}
+if ($maintenance = 12345) {
+    rewrite ^ https://www.trustroots.org/maintenance last;
+    return 200;
+}
+location /robots.txt {
+    default_type text/plain;
+    alias /srv/trustroots/public/robots.txt;
+}
+location /favicon.ico {
+    default_type image/x-icon;
+    alias /srv/trustroots/public/favicon.ico;
+}
+location /maintenance.svg {
+    default_type image/svg+xml;
+    alias /srv/trustroots/public/maintenance/maintenance.svg;
+}
+location /maintenance {
+    default_type text/html;
+    alias /srv/trustroots/public/maintenance/index.html;
+}
 ```
 
 Test configuration by running `sudo nginx -t` and start/stop/restart nginx by `sudo service nginx {start|stop|restart|reload|force-reload|status|configtest|rotate|upgrade}`
