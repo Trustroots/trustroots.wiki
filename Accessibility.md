@@ -2,7 +2,7 @@
 
 ## Current issues 
 
-''please add''
+*please add*
 
 
 ## WACG 2.0 
@@ -49,5 +49,3 @@ There is work going on a large rewrite of everything, it would be good to get le
 ## Links
 * a readable [http://www.evengrounds.com/wcag-tutorial WCAG tutorial]
 * [http://a11yproject.com/ a11yproject]  Simple articles and nice resources
-
-''This is a stub. Please click edit and extend this article.''
