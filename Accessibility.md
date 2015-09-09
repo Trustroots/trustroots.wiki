@@ -2,8 +2,7 @@
 
 ## Current issues 
 
-*please add*
-
+* https://github.com/Trustroots/trustroots/issues/195
 
 ## WACG 2.0 
 
