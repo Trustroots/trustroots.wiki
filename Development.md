@@ -17,7 +17,7 @@ We're trying waffle.io to get an overview of issues:
 * Everyone pushes to master _often_. Keep feature branches at your personal repo.
 * [Tests](#Testing)! [We use Travis-cli](https://travis-ci.org/) to inform us when something fails. Don't be the weasel! :-)
 * Write [JSDoc](http://usejsdoc.org/) comment blocks, please, or add them when you see them missing (almost nowhere atm).
-* Check [Accessibility].
+* Check [[Accessibility]].
 * [Mikael](https://github.com/simison) is responsible of deployments to production, ask more for details.
 
 # The application
