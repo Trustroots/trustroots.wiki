@@ -15,9 +15,10 @@ We're trying waffle.io to get an overview of issues:
 * Install [EditorConfig](http://editorconfig.org/) to your IDE if possible
 * We're aiming for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) methods (not quite there yet) and [discussing about dev/staging](https://github.com/Trustroots/trustroots/issues/117)
 * Everyone pushes to master _often_. Keep feature branches at your personal repo.
-* [Tests](http://meanjs.org/docs.html#server-tests), [tests](http://meanjs.org/docs.html#angularjs-tests), [tests](https://travis-ci.org/)... (BIG [TODO](https://github.com/Trustroots/trustroots/issues/34))
-* Write [JSDoc](http://usejsdoc.org/) comment blocks, please.
-* [Mikael](github.com/simison) is responsible of deployments to production, ask more for details.
+* [Tests](#Testing)! [We use Travis-cli](https://travis-ci.org/) to inform us when something fails. Don't be the weasel! :-)
+* Write [JSDoc](http://usejsdoc.org/) comment blocks, please, or add them when you see them missing (almost nowhere atm).
+* Check [Accessibility].
+* [Mikael](https://github.com/simison) is responsible of deployments to production, ask more for details.
 
 # The application
 * **MEAN** stack with [MEAN.js](http://meanjs.org/) boilerplate: [MongoDB](www.mongodb.org), [ExpressJS](http://expressjs.com/), [AngularJS](https://angularjs.org/), [NodeJS](http://nodejs.org/). Additionally stuff like [Bootstrap](http://getbootstrap.com/), [Leaflet](http://leafletjs.com/) etc. 
