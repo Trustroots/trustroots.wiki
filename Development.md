@@ -1,5 +1,5 @@
 # Installation
-See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) how to install Trustroots.
+See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) how to install Trustroots  and [INSTALL-VAGRANT.md](https://github.com/Trustroots/trustroots/blob/master/INSTALL-VAGRANT.md) if you want the quick way with Vagrant.
 
 # Join the team?
 * Contact us via [form](http://ideas.trustroots.org/contact/), or drop [Mikael](http://www.mikaelkorpela.fi) a message or [join the chat](http://webchat.freenode.net/?channels=trustroots)
