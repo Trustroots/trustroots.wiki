@@ -1,3 +1,4 @@
+# Installation
 See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) how to install Trustroots.
 
 # Join the team?
