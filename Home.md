@@ -13,7 +13,6 @@ See [[Development]]
 # System
 * [[Server]]
 * [[Monitoring]]
-* [[SSL Certificate]]
 
 # Other
 * [[Related projects]] we highly resonate with.
