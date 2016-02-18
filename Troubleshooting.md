@@ -36,6 +36,9 @@ You shouldn't run update scripts with sudo anyway.
 #### Error at signup page
 Make sure you've set mailer settings as described at [install instructions](https://github.com/Trustroots/trustroots/#installation).
 
+#### No icons
+Make sure you're connected to internet and try running `gulp fontello` (local) `docker-compose run gulp fontello` (Docker).
+
 #### My database is not up to date with model
 Try to run migration script by typing `migrate`. If this doesn't work, install migration module globally `npm install -g migrate` and then try again. You can also empty your database and run `node ./scripts/fillTestData.js 1000` to get yourself fresh database. 
 If you're running the app inside docker, remember to run these inside containers, e.g.: `docker-compose run trustroots migrate`
