@@ -61,3 +61,6 @@ Might be caused by `migrations/.migrate` file. Try removing/renaming it.
 
 ### Phusion Passenger: "Disconnecting client with error: client socket write error: Broken pipe (errno=32)"
 [You can ignore this.](http://stackoverflow.com/a/29004608)
+
+### Getting `ENOTFOUND` NPM install errors when doing Docker installation.
+If you're not really offline, your VN might be confused because of your DNS setting, a proxy or changed wifi. Restarting the VM picks up the updated network configuration: `docker-machine restart`
