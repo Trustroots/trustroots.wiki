@@ -4,7 +4,7 @@ _Nobody can do everything, but everyone can do something._
 
 We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
 
-[Contact us](https://www.trustroots.org/support/) if you'd like to help.
+[Contact us](https://www.trustroots.org/contact/) if you'd like to help.
 
 ## What can I do to help?
 
@@ -20,7 +20,7 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 ### Test the website
 * Use the website: travel and find and contact hosts
 * Test with different mobile devices, browsers and screen sizes
-* Report bugs [on GitHub](https://github.com/Trustroots/trustroots/issues/new) or use [contact form](https://www.trustroots.org/support/).
+* Report bugs [on GitHub](https://github.com/Trustroots/trustroots/issues/new) or use [contact form](https://www.trustroots.org/contact/).
 
 ### Proofreading
 * Find spelling errors and send us corrections
