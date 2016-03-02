@@ -5,6 +5,8 @@ _Expect problems and eat them for breakfast._
 If you're not really offline, your VN might be confused because of your DNS setting, a proxy or changed wifi. Restarting the VM picks up the updated network configuration: `docker-machine restart`
 
 #### Getting flooded by `Received event die for container XYZ` messages
+If they're coming from Nginx it might mean that NodeJS app either crashed or isn't running yet. Wait for _"Trustroots is up and running now."_ message.
+
 See [this comment](https://github.com/jwilder/nginx-proxy/issues/122#issuecomment-185612265).
 
 ## Installed locally
