@@ -71,9 +71,6 @@ _Much of a cache table for [Message](#messages)_
 - **created** (date)
 - **read** (boolean) — _if **userTo** has seen the message._
 
-## Events (TODO)
-_Much along the lines of [Riotevent](https://github.com/riotevent)._
-
 ## Sessions
 _[Passport](http://passportjs.org/) stuff._
 - **_id**
