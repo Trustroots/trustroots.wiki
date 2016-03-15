@@ -1,5 +1,5 @@
 # Installation
-See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) how to install Trustroots  and [INSTALL-VAGRANT.md](https://github.com/Trustroots/trustroots/blob/master/INSTALL-VAGRANT.md) if you want the quick way with Vagrant.
+See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md) how to install Trustroots  and [INSTALL-DOCKER.md](https://github.com/Trustroots/trustroots/blob/master/INSTALL-DOCKER.md) if you want the quick way with Docker.
 
 # Join the team?
 * Contact us via [form](http://ideas.trustroots.org/contact/), or drop [Mikael](http://www.mikaelkorpela.fi) a message or [join the chat](http://webchat.freenode.net/?channels=trustroots)
@@ -89,14 +89,19 @@ Written in Python, using Selenium ([#225](https://github.com/Trustroots/trustroo
 ... mainly for the API routes ([example](https://github.com/Trustroots/trustroots/blob/master/modules/messages/tests/server/message.server.routes.tests.js)).
 
 #### Run tests
-* `grunt test` for everything,
-* `grunt test:server` for Mocha tests,
-* `grunt test:client` for testing Karma-unit tests and 
-* `grunt test:selenium` to run Selenium tests. Requires Python. Make sure Trustroots is running already as this task won't spin it up first. This task isn't included in the main test task. If you want to pass custom domain to test for Selenium you can do so by running: `python ./scripts/selenium/test.py http://dev.trustroots.org/`
+* `npm test` for everything,
+* `npm run test:server` for Mocha tests,
+* `npm run test:server:watch` same with watching,
+* `npm run test:server:watch:onlyChanged` same with watching and re-run only changed tests,
+* `npm run test:client` for testing Karma-unit tests and 
+* `npm run test:selenium` to run Selenium tests. Requires Python. Make sure Trustroots is running already as this task won't spin it up first. This task isn't included in the main test task. If you want to pass custom domain to test for Selenium you can do so by running: `python ./scripts/selenium/test.py http://dev.trustroots.org/`
 
 ## Documentation
 Documents our internal API end points. Great help for writing integration tests.
 
-Refer to [readme](https://github.com/Trustroots/trustroots/blob/master/README.md#documentation) how to generate docs.
+[developers.trustroots.org/docs/api](http://developers.trustroots.org/docs/api/)
 
-To edit API docs, use [Swagger editor](http://editor.swagger.io/). Import `./public/developers/swagger.yaml`, do your changes and export to `./public/developers/swagger.json`.
+[Swagger editor](http://editor.swagger.io/) file: [swagger.json](https://raw.githubusercontent.com/Trustroots/developers/gh-pages/docs/swagger.json)
+
+## More?
+See [developers.trustroots.org](http://developers.trustroots.org/)
