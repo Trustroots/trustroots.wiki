@@ -9,6 +9,16 @@ If they're coming from Nginx it might mean that NodeJS app either crashed or isn
 
 See [this comment](https://github.com/jwilder/nginx-proxy/issues/122#issuecomment-185612265).
 
+#### No space left on device
+Running this might help ([via](https://github.com/docker/docker/issues/10613#issuecomment-188139492)):
+```bash
+# remove stopped containers
+docker rm $(docker ps -a -q)
+
+# remove dangling images
+docker rmi $(docker images -q --filter "dangling=true")
+```
+
 ## Installed locally
 
 #### Error related to node-gyp
