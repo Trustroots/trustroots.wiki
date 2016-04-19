@@ -21,6 +21,21 @@ docker rmi $(docker images -q --filter "dangling=true")
 
 ## Installed locally
 
+#### MongoError: connect ECONNREFUSED
+Seeing this?
+```bash
+{ [MongoError: connect ECONNREFUSED 127.0.0.1:27017]
+  name: 'MongoError',
+  message: 'connect ECONNREFUSED 127.0.0.1:27017' }
+[17:05:51] [nodemon] clean exit - waiting for changes before restart
+```
+
+Make sure your MongoDB is running at localhost at default port (27017).
+
+If you are running Mongo somewhere else and/or it requires authentication, open `./config/env/development.js` and copy whole `db` block to `./config/env/local.js`. Make required changes there and restart the app.
+
+Command to run MongoDB is usually `mongod`.
+
 #### Error related to node-gyp
 If you get errors about `node-gyp` when doing `npm install/update`, check you have [build tools installed](https://github.com/TooTallNate/node-gyp#installation). 
 * For **Windows** you might need to install python or Visual Studio.
