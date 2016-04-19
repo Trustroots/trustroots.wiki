@@ -2,7 +2,7 @@ _Expect problems and eat them for breakfast._
 
 ## Installed via Docker
 #### Getting `ENOTFOUND` NPM install errors when doing Docker installation.
-If you're not really offline, your VN might be confused because of your DNS setting, a proxy or changed wifi. Restarting the VM picks up the updated network configuration: `docker-machine restart`
+If you're not really offline, your VirtualMachine might be confused because of your DNS setting, a proxy or changed wifi. Restarting the VM picks up the updated network configuration: `docker-machine restart`. Follow instructions it might give you.
 
 #### Getting flooded by `Received event die for container XYZ` messages
 If they're coming from Nginx it might mean that NodeJS app either crashed or isn't running yet. Wait for _"Trustroots is up and running now."_ message.
@@ -68,7 +68,7 @@ Make sure you're connected to internet and try running `npm run fontello` (local
 
 #### My database is not up to date with model
 Try to run migration script by typing `migrate`. If this doesn't work, install migration module globally `npm install -g migrate` and then try again. You can also empty your database and run `node ./scripts/fillTestData.js 1000` to get yourself fresh database. 
-If you're running the app inside docker, remember to run these inside containers, e.g.: `docker-compose run trustroots migrate`
+If you're running the app inside docker, remember to run these inside containers, e.g.: `docker-compose run trustroots npm run migrate`
 
 #### Migration script says "SyntaxError: Unexpected end of input"
 Might be caused by `migrations/.migrate` file. Try removing/renaming it.
@@ -76,6 +76,7 @@ Might be caused by `migrations/.migrate` file. Try removing/renaming it.
 ## Tests
 
 #### Can't run Selenium tests (test.py)
+* Selenium tests might be outdated (as of 04/2016 they are).
 * Do you have selenium installed? `pip install selenium`
 * Do you have pip/setuptools installed? `wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py && rm get-pip.py`
 * Is your python version 2.x? `python --version`
