@@ -3,3 +3,7 @@
 - Wintersports
 - Ultralight backpacking / Minimalism
 - Slackline
+- Acroyoga
+- Aikido
+- Contact improv
+- Meditation
