@@ -7,3 +7,4 @@
 - Aikido
 - Contact improv
 - Meditation
+- Tech Geeks
