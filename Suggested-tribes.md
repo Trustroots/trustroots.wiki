@@ -8,3 +8,4 @@
 - Contact improv
 - Meditation
 - Tech Geeks
+- Interrail
