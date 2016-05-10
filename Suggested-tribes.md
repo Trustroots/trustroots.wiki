@@ -1,4 +1,4 @@
-- Cyclists
+- Cyclists +1
 - Artists
 - Wintersports
 - Ultralight backpacking / Minimalism
@@ -9,3 +9,6 @@
 - Meditation
 - Tech Geeks
 - Interrail
+- Poets
+- Writers
+- 
