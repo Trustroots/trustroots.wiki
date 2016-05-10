@@ -16,3 +16,9 @@
 - Circus artists
 - Cooks
 - Foodies
+- Acrobatics
+- Jugglers
+- Yoga
+- Meditation
+- Actors
+- Beer
