@@ -10,4 +10,9 @@
 - Tech Geeks
 - Interrail
 - Poets
-- Writers
+- Writers +1
+- Digital nomads
+- Designers
+- Circus artists
+- Cooks
+- Foodies
