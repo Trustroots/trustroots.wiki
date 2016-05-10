@@ -1,4 +1,4 @@
-- Cyclists +1
+- Cyclists +3
 - Artists
 - Wintersports
 - Ultralight backpacking / Minimalism
