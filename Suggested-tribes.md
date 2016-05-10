@@ -19,7 +19,6 @@
 - Acrobatics
 - Jugglers
 - Yoga
-- Meditation
 - Actors
 - Beer
 - Polyglots
