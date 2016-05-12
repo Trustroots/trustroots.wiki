@@ -1,4 +1,5 @@
-- Cyclists +6
+- Cyclists +7
+- Writers +2
 - Artists
 - Wintersports
 - Ultralight backpacking / Minimalism
@@ -10,7 +11,6 @@
 - Tech Geeks
 - Interrail
 - Poets
-- Writers +1
 - Digital nomads
 - Designers
 - Circus artists
@@ -23,6 +23,16 @@
 - Beer
 - Polyglots
 - Highschool students
+- Smokers
+- Frisbee players
+- Movie makers
+- Urban Explorers 
+- Feminism 
+- Skills swap\Resource sharing 
+- Activists 
+- Spirituality/Personal development 
+- Rainbow Family 
+- Storytellers (writers, filmmakers etc)
 
 
 #### Other comments
