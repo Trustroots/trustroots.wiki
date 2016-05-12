@@ -1,4 +1,4 @@
-- Cyclists +7
+- Cyclists +8
 - Writers +2
 - Artists
 - Wintersports
