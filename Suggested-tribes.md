@@ -1,4 +1,3 @@
-- Cyclists +8
 - Writers +2
 - Artists
 - Wintersports
@@ -33,6 +32,7 @@
 - Spirituality/Personal development 
 - Rainbow Family 
 - Storytellers (writers, filmmakers etc)
+- Wikipedicians
 
 
 #### Other comments
