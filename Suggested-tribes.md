@@ -1,5 +1,9 @@
 - Writers +2
 - Artists
+- Creative Minds
+- Crafts/Artisans
+- Boardgame enthusiasts
+- Anime/manga/comic nerds
 - Wintersports
 - Ultralight backpacking / Minimalism
 - Slackline
