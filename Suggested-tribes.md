@@ -14,7 +14,7 @@
 - Tech Geeks
 - Interrail
 - Poets
-- Digital nomads
+- Digital nomads +1
 - Designers
 - Circus artists
 - Cooks
@@ -25,7 +25,7 @@
 - Actors
 - Beer
 - Polyglots
-- Highschool students
+- Highschool students +1
 - Smokers
 - Frisbee players
 - Movie makers
