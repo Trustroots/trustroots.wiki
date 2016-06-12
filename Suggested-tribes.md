@@ -17,8 +17,7 @@
 - Digital nomads +1
 - Designers
 - Circus artists
-- Cooks
-- Foodies / cooking +1
+- Foodies / cooking +3
 - Acrobatics
 - Jugglers
 - Yoga
