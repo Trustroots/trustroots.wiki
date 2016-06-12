@@ -50,7 +50,7 @@
 - Music styles
 - Can borrow bicycle
 - Surfer
-- Hikers, mountain lovers, outdoorsy people
+- Hikers, mountain lovers, outdoorsy people +1
 - Sailors
 - Burners
 
