@@ -1,4 +1,4 @@
-- Writers +2
+- Writers +3
 - Artists
 - Creative Minds
 - Crafts/Artisans
@@ -10,7 +10,7 @@
 - Acroyoga
 - Aikido
 - Contact improv
-- Meditation
+- Meditation +1
 - Tech Geeks
 - Interrail
 - Poets
@@ -20,7 +20,7 @@
 - Foodies / cooking +3
 - Acrobatics
 - Jugglers
-- Yoga
+- Yoga +1
 - Actors
 - Beer
 - Polyglots
@@ -35,7 +35,7 @@
 - Spirituality/Personal development +1
 - Spirituality(psychedelia)
 - Rainbow Family +1
-- Storytellers (writers, filmmakers etc)
+- Storytellers (writers, filmmakers etc) +1
 - Wikipedicians
 - Socialist/ Communist/ Anarchist +1
 - Women hosting Women 
@@ -47,6 +47,12 @@
 - Cosmopolitans
 - Religions
 - Sports
+- Music styles
+- Can borrow bicycle
+- Surfer
+- Hikers, mountain lovers, outdoorsy people
+- Sailors
+- Burners
 
 
 #### Other comments
