@@ -53,6 +53,8 @@
 - Hikers, mountain lovers, outdoorsy people +1
 - Sailors
 - Burners
+- YouTubers
+- 
 
 
 #### Other comments
