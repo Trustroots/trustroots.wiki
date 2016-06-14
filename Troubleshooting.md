@@ -20,11 +20,12 @@ docker rmi $(docker images -q --filter "dangling=true")
 ```
 
 #### Couldn't connect to Docker daemon
+Getting this error?
 ```bash
 ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.
 ```
 
-##### Is your machine running? Try
+Is your machine running? Try:
 ```bash
 docker-machine start default
 ```
@@ -34,7 +35,6 @@ If it is (and you can see it with `docker-machine ls`, and its name really is "d
 ```bash
 eval "$(docker-machine env default)"
 ```
-
 
 ## Installed locally
 
