@@ -19,6 +19,23 @@ docker rm $(docker ps -a -q)
 docker rmi $(docker images -q --filter "dangling=true")
 ```
 
+#### Couldn't connect to Docker daemon
+```bash
+ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.
+```
+
+##### Is your machine running? Try
+```bash
+docker-machine start default
+```
+
+If it is (and you can see it with `docker-machine ls`, and its name really is "default"), try connecting your shell to the machine:
+
+```bash
+eval "$(docker-machine env default)"
+```
+
+
 ## Installed locally
 
 #### MongoError: connect ECONNREFUSED
