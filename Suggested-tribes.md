@@ -23,7 +23,7 @@
 - Yoga +1
 - Actors
 - Beer
-- Polyglots
+- Polyglots +1
 - Highschool students +1
 - Smokers
 - Frisbee players
@@ -54,6 +54,9 @@
 - Sailors
 - Burners
 - YouTubers
+- Freight train riders
+- hobos, tramps 
+- Squatters
 
 
 #### Other comments
