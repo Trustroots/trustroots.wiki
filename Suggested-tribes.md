@@ -54,7 +54,6 @@
 - Sailors
 - Burners
 - YouTubers
-- 
 
 
 #### Other comments
