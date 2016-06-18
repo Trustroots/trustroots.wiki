@@ -57,6 +57,9 @@
 - Freight train riders
 - hobos, tramps 
 - Squatters
+- Esperanto
+- Dancers
+
 
 
 #### Other comments
