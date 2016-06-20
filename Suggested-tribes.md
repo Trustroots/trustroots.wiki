@@ -45,7 +45,7 @@
 - Geocaching
 - Scouts
 - Cosmopolitans
-- Religions
+- Religions +1
 - Sports
 - Music styles
 - Can borrow bicycle
@@ -59,8 +59,8 @@
 - Squatters
 - Esperanto
 - Dancers
-
-
+- Rock climbers
+- Skateboarders
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
