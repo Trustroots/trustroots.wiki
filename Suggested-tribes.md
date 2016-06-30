@@ -16,14 +16,14 @@
 - Poets
 - Digital nomads +1
 - Designers
-- Circus artists
+- Circus artists +1
 - Foodies / cooking +3
 - Acrobatics
-- Jugglers
+- Jugglers +1
 - Yoga +1
 - Actors
 - Beer
-- Polyglots +1
+- Polyglots +2
 - Highschool students +1
 - Smokers
 - Frisbee players
@@ -34,7 +34,7 @@
 - Activists 
 - Spirituality/Personal development +1
 - Spirituality(psychedelia)
-- Rainbow Family +1
+- Rainbow Family +2
 - Storytellers (writers, filmmakers etc) +1
 - Wikipedicians
 - Socialist/ Communist/ Anarchist +1
@@ -60,7 +60,11 @@
 - Esperanto
 - Dancers
 - Rock climbers
+- Languages
 - Skateboarders
+- Sports hitchhiking
+- People traveling with vans
+
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
