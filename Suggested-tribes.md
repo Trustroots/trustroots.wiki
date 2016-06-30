@@ -62,7 +62,7 @@
 - Rock climbers
 - Languages
 - Skateboarders
-- Sports hitchhiking
+- [Competitive autostoppers](http://hitchwiki.org/en/competitive_autostop)
 - People traveling with vans
 
 
