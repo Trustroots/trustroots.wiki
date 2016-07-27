@@ -1,7 +1,7 @@
 - Writers +3
 - Artists
 - Creative Minds
-- Crafts/Artisans
+- Crafts/Artisans +1
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
@@ -19,7 +19,7 @@
 - Circus artists +1
 - Foodies / cooking +3
 - Acrobatics
-- Jugglers +1
+- Jugglers +2
 - Yoga +1
 - Actors
 - Beer
@@ -64,6 +64,7 @@
 - Skateboarders
 - [Competitive autostoppers](http://hitchwiki.org/en/competitive_autostop)
 - People traveling with vans
+- Seniors
 
 
 #### Other comments
