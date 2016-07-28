@@ -4,18 +4,16 @@
 * [Nomadwiki](http://nomadwiki.org/)
 
 ## Hospex friends
-Projects that focus on free software and real life sharing.
-* [BeWelcome](https://www.bewelcome.org/) free software non profit democratic hospitality exchange
-* [Nomadnetwork](http://nomadnetwork.org)
-* [Warmshowers](http://warmshowers.org)
+Non-profit projects that focus on free software and real life sharing.
+* [BeWelcome](https://www.bewelcome.org/)
+* [Warmshowers](http://warmshowers.org/)
+* [Hackercouch](https://hackercouch.com/)
+
+## Other projects, might might be interesting to check out
 * [ThePoosh](http://thepoosh.org/)
 * [Volunteersbase](http://www.volunteersbase.com/)
 * [RoamALot](https://www.roamalot.com/)
-* [Hackercouch](https://github.com/jancborchardt/hackercouch)
 * [Hitchlog](http://www.hitchlog.com/)
-
-## Other projects "outside this list"
-...but might be interesting to check out.
 * http://findanomad.com/  
 * http://where-my-nomads.at/
 * http://www.backpackclub.org/
@@ -26,11 +24,18 @@ Projects that focus on free software and real life sharing.
 * http://www.ecobasa.org/en/
 * http://www.borrowmybike.org
 * http://bike-sharing.org/
+* http://www.bikesurf.org/
 * http://mumimhere.info/
 * https://www.worldpackers.com/
-* https://trampolinn.com/
 * http://www.pitchplace.org/
 * http://www.sustainablecouch.org/
 * http://www.staydu.com/
 * http://thereiam.org/
 * http://nomad.network/
+* https://foodsharing.de/
+* https://www.yunity.org/
+* https://nomadbase.io/
+
+## Airbnb'ish projects
+* http://www.staydu.com/
+* https://www.guesttoguest.com/en/
