@@ -39,3 +39,4 @@ Non-profit projects that focus on free software and real life sharing.
 ## Airbnb'ish projects
 * http://www.staydu.com/
 * https://www.guesttoguest.com/en/
+* https://www.gocampr.com/
