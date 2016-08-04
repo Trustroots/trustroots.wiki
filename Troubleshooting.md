@@ -71,6 +71,9 @@ unset PYTHONHOME
 #### No CSS/JS assets
 Make sure you have [Bower](http://bower.io/) installed and then run `bower install`.
 
+#### When Bower is giving problems
+It may help to `rm -rf ~/.cache/bower` and `rm -rf public/lib` (in your Trustroots repo clone) on GNU/Linux and macOS and then run `bower install`.
+
 #### NPM giving EACCESS errors
 You probably have an issue with directory permissions. Read [this answer](http://stackoverflow.com/a/16151707) for how to fix it.
 You shouldn't run update scripts with sudo anyway.
