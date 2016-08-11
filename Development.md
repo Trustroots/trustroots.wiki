@@ -1,10 +1,11 @@
 # Installation
-See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md#installing) for how to get started.
+* See [README.md](https://github.com/Trustroots/trustroots/blob/master/README.md#installing) for how to get started.
+* To install mobile app (Android), see [mobile repository](https://github.com/Trustroots/Trustroots-React-Native).
 
 # Join the team?
 * Contact us via [form](https://www.trustroots.org/contact), drop [Mikael](http://www.mikaelkorpela.fi) a message or join the chat [on IRC](http://webchat.freenode.net/?channels=trustroots).
 * See [issue list](https://github.com/Trustroots/trustroots/issues/) and read about [[milestones]].
-* We're quite planned and tasks are done in prioritised order so starting to write code without communicating with the team first mixes up things. It doesn't mean that you can't work on other things. We value all progress. If you think a decentralized Trustroots is gonna be the bomb, go ahead and start hacking on that. That said, drop us a line first before you start working on something.
+* We're quite planned and tasks are done in prioritised order so starting to write code without communicating with the team first mixes up things. It doesn't mean that you can't work on other things. We value all progress. If you've found a bug, feel free to just fix it and send us pull requests. That said, drop us a line first before you start working on something bigger.
 * Features list is kept short and simple. While many things would be awesome to have, it sometimes makes more sense to make less but better. We know it's fun to work on your own ideas but this is a team effort. Avoid clutter and keep things simple.
 * It would be good if you'd get familiar with the code base with smaller tasks, see [easy](https://github.com/Trustroots/trustroots/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy) tag for those. Ask us for guidance and we'll help.
 * We're looking forward to work with proactive, talented hackers! :-) It's easier to work with people who can commit for longer term, who are proactive and can work independently. [Kudos!](https://github.com/Trustroots/trustroots/blob/master/public/humans.txt)
@@ -22,7 +23,9 @@ We're trying waffle.io to get [an overview of issues](https://waffle.io/Trustroo
 # The application
 * **MEAN** stack, seeded originally with [MEAN.js](http://meanjs.org/) boilerplate: [MongoDB](www.mongodb.org), [ExpressJS](http://expressjs.com/), [AngularJS](https://angularjs.org/) v1, [NodeJS](http://nodejs.org/). Additionally stuff like [Bootstrap](http://getbootstrap.com/), [Leaflet](http://leafletjs.com/) etc. 
 * [[Database]] scheme (look for `*.server.model.js` project files to check most up to date info)
-* [[Angular Directives]]
+
+# The mobile app
+We have a React Native app for Android written in ClojureScript: https://github.com/Trustroots/Trustroots-React-Native
 
 ## Coding conventions
 - Project has [.editorconfig](https://github.com/Trustroots/trustroots/blob/master/.editorconfig) file, we recommend to [download extension for your IDE](http://editorconfig.org/#download).
