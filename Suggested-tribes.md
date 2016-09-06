@@ -58,7 +58,7 @@
 - hobos, tramps 
 - Squatters
 - Esperanto
-- Dancers
+- Dancers +1
 - Rock climbers
 - Languages
 - Skateboarders
