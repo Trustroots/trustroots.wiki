@@ -1,6 +1,6 @@
 - Writers +3
-- Artists
-- Creative Minds
+- Artists +5
+- Creative Minds / creativity +1
 - Crafts/Artisans +1
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
@@ -9,18 +9,19 @@
 - Slackline
 - Acroyoga
 - Aikido
-- Contact improv
-- Meditation +1
+- Contact improv +1
+- Meditation +2
 - Tech Geeks
 - Interrail
 - Poets
-- Digital nomads +1
+- Digital nomads +3
 - Designers
 - Circus artists +1
 - Foodies / cooking +3
 - Acrobatics
-- Jugglers +2
-- Yoga +1
+- Jugglers +3
+- Yoga +3
+- Body work/healing techniques
 - Actors
 - Beer
 - Polyglots +2
@@ -29,19 +30,20 @@
 - Frisbee players
 - Movie makers
 - Urban Explorers 
-- Feminism 
+- Feminism +1
 - Skills swap\Resource sharing 
-- Activists 
-- Spirituality/Personal development +1
+- Activists +1
+- Spirituality/Personal development +2
 - Spirituality(psychedelia)
-- Rainbow Family +2
+- Rainbow Family / Rainbow Gatherings +3
 - Storytellers (writers, filmmakers etc) +1
 - Wikipedicians
-- Socialist/ Communist/ Anarchist +1
+- Socialist / Communist 
+- Anarchist +3
+- Anticapitalist
 - Women hosting Women 
 - Travellers of Colour
 - Graffiti and street artists
-- Artists & creatives +1
 - Geocaching
 - Scouts
 - Cosmopolitans
@@ -50,23 +52,39 @@
 - Music styles
 - Can borrow bicycle
 - Surfer
-- Hikers, mountain lovers, outdoorsy people +1
-- Sailors
+- Hikers, mountain lovers, outdoorsy people +2
+- Sailors +1
 - Burners
 - YouTubers
-- Freight train riders
+- Freight train riders / train hoppers +1
 - hobos, tramps 
-- Squatters
+- Squatters +1
 - Esperanto
-- Dancers +1
-- Rock climbers
+- Dancers +4
+- Climbers +1
 - Languages
 - Skateboarders
 - [Competitive autostoppers](http://hitchwiki.org/en/competitive_autostop)
 - People traveling with vans
-- Seniors
+- Seniors / Retirees +2
 - Cosplay
 - Chajin
+- Unicycle
+- salsa dancers +2
+- Permaculturists
+- Antitheist
+- Psychonauts
+- Motorists
+- Business 
+- Entrepreneurs +1
+- Social Impact
+- Fetish
+- Raw (food?)
+- DIY
+- Frutarians
+- Painters
+- Polyamory
+
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
