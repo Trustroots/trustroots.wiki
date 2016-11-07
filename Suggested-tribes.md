@@ -1,7 +1,33 @@
-- Writers +3
 - Artists +5
+- Dancers +4
+- Writers +3
+- Digital nomads +3
+- Foodies / cooking +3
+- Rainbow Family / Rainbow Gatherings +3
+- Jugglers +3
+- Anarchist +3
+- Yoga +3
+- Meditation +2
+- Seniors / Retirees +2
+- Spirituality/Personal development +2
+- salsa dancers +2
+- Hikers, mountain lovers, outdoorsy people +2
+- Polyglots +2
 - Creative Minds / creativity +1
+- Contact improv +1
 - Crafts/Artisans +1
+- Circus artists +1
+- Religions +1
+- Sailors +1
+- Highschool students +1
+- Spirituality(psychedelia) +1
+- Freight train riders / train hoppers +1
+- Squatters +1
+- Climbers +1
+- Entrepreneurs +1
+- Storytellers (writers, filmmakers etc) +1
+- Activists +1
+- Feminism +1
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
@@ -9,37 +35,21 @@
 - Slackline
 - Acroyoga
 - Aikido
-- Contact improv +1
-- Meditation +2
 - Tech Geeks
 - Interrail
 - Poets
-- Digital nomads +3
 - Designers
-- Circus artists +1
-- Foodies / cooking +3
 - Acrobatics
-- Jugglers +3
-- Yoga +3
 - Body work/healing techniques
 - Actors
 - Beer
-- Polyglots +2
-- Highschool students +1
 - Smokers
 - Frisbee players
 - Movie makers
 - Urban Explorers 
-- Feminism +1
 - Skills swap\Resource sharing 
-- Activists +1
-- Spirituality/Personal development +2
-- Spirituality(psychedelia)
-- Rainbow Family / Rainbow Gatherings +3
-- Storytellers (writers, filmmakers etc) +1
 - Wikipedicians
 - Socialist / Communist 
-- Anarchist +3
 - Anticapitalist
 - Women hosting Women 
 - Travellers of Colour
@@ -47,36 +57,25 @@
 - Geocaching
 - Scouts
 - Cosmopolitans
-- Religions +1
 - Sports
 - Music styles
 - Can borrow bicycle
 - Surfer
-- Hikers, mountain lovers, outdoorsy people +2
-- Sailors +1
 - Burners
 - YouTubers
-- Freight train riders / train hoppers +1
 - hobos, tramps 
-- Squatters +1
 - Esperanto
-- Dancers +4
-- Climbers +1
 - Languages
 - Skateboarders
 - [Competitive autostoppers](http://hitchwiki.org/en/competitive_autostop)
 - People traveling with vans
-- Seniors / Retirees +2
 - Cosplay
 - Chajin
 - Unicycle
-- salsa dancers +2
 - Permaculturists
 - Antitheist
-- Psychonauts
 - Motorists
 - Business 
-- Entrepreneurs +1
 - Social Impact
 - Fetish
 - Raw (food?)
