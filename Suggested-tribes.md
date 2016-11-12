@@ -27,7 +27,7 @@
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
-- Feminism +1
+- Feminists +2
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
