@@ -1,22 +1,24 @@
 - Artists +5
-- Dancers +4
+- Dancers +5
 - Writers +3
 - Digital nomads +3
 - Foodies / cooking +3
 - Rainbow Family / Rainbow Gatherings +3
 - Jugglers +3
 - Anarchist +3
-- Yoga +3
+- Yoga +4
 - Meditation +2
 - Seniors / Retirees +2
 - Spirituality/Personal development +2
 - salsa dancers +2
 - Hikers, mountain lovers, outdoorsy people +2
 - Polyglots +2
+- Feminists +2
+- Body work/healing techniques +2
+- Contact improv +2
 - Creative Minds / creativity +1
-- Contact improv +1
 - Crafts/Artisans +1
-- Circus artists +1
+- Circus artists +2
 - Religions +1
 - Sailors +1
 - Highschool students +1
@@ -27,7 +29,7 @@
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
-- Feminists +2
+- Permaculturists +1
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
@@ -40,7 +42,6 @@
 - Poets
 - Designers
 - Acrobatics
-- Body work/healing techniques
 - Actors
 - Beer
 - Smokers
@@ -72,7 +73,6 @@
 - Cosplay
 - Chajin
 - Unicycle
-- Permaculturists
 - Antitheist
 - Motorists
 - Business 
