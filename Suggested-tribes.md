@@ -1,17 +1,17 @@
 - Artists +5
 - Dancers +5
+- Yoga +4
 - Writers +3
 - Digital nomads +3
 - Foodies / cooking +3
 - Rainbow Family / Rainbow Gatherings +3
 - Jugglers +3
 - Anarchist +3
-- Yoga +4
+- Hikers, mountain lovers, outdoorsy people +3
 - Meditation +2
 - Seniors / Retirees +2
 - Spirituality/Personal development +2
 - salsa dancers +2
-- Hikers, mountain lovers, outdoorsy people +2
 - Polyglots +2
 - Feminists +2
 - Body work/healing techniques +2
@@ -83,6 +83,8 @@
 - Frutarians
 - Painters
 - Polyamory
+- Programmers
+
 
 
 #### Other comments
