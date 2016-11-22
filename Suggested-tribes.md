@@ -1,13 +1,13 @@
 - Artists +5
 - Dancers +5
-- Yoga +4
+- Yoga +5
+- Jugglers +4
 - Writers +3
 - Digital nomads +3
 - Foodies / cooking +3
 - Rainbow Family / Rainbow Gatherings +3
-- Jugglers +3
 - Anarchist +3
-- Hikers, mountain lovers, outdoorsy people +3
+- Hikers, mountain lovers, outdoorsy people +4
 - Meditation +2
 - Seniors / Retirees +2
 - Spirituality/Personal development +2
@@ -24,8 +24,8 @@
 - Highschool students +1
 - Spirituality(psychedelia) +1
 - Freight train riders / train hoppers +1
-- Squatters +1
-- Climbers +1
+- Squatters +2
+- Climbers +2
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
@@ -35,7 +35,7 @@
 - Wintersports
 - Ultralight backpacking / Minimalism
 - Slackline
-- Acroyoga
+- Acroyoga +1
 - Aikido
 - Tech Geeks
 - Interrail
@@ -55,6 +55,7 @@
 - Women hosting Women 
 - Travellers of Colour
 - Graffiti and street artists
+- Freecamping
 - Geocaching
 - Scouts
 - Cosmopolitans
@@ -84,7 +85,7 @@
 - Painters
 - Polyamory
 - Programmers
-
+- House sitters
 
 
 #### Other comments
