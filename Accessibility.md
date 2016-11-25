@@ -1,4 +1,4 @@
-**Accessibility** is important. We want BeWelcome to be inclusive. So our websites have to be accessible to blind people.  
+**Accessibility** is important. We want Trustroots to be inclusive. So our websites have to be accessible to blind people.  
 
 ## Current issues 
 
