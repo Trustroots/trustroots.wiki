@@ -1,10 +1,10 @@
-- Artists +5
+- Artists +7
 - Dancers +5
 - Yoga +5
 - Jugglers +4
-- Writers +3
+- Writers +5
 - Digital nomads +3
-- Foodies / cooking +3
+- Foodies / cooking +4
 - Rainbow Family / Rainbow Gatherings +3
 - Anarchist +3
 - Hikers, mountain lovers, outdoorsy people +4
@@ -16,9 +16,9 @@
 - Feminists +2
 - Body work/healing techniques +2
 - Contact improv +2
-- Creative Minds / creativity +1
+- Creative Minds / creativity +2
 - Crafts/Artisans +1
-- Circus artists +2
+- Circus artists +3
 - Religions +1
 - Sailors +1
 - Highschool students +1
@@ -30,19 +30,23 @@
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
 - Permaculturists +1
+- Motorists +1
+- Actors +1
+- Performers
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
 - Ultralight backpacking / Minimalism
 - Slackline
 - Acroyoga +1
+- DIY +1
+- Poets +1
+- Tech Geeks +1
 - Aikido
-- Tech Geeks
 - Interrail
-- Poets
+- Signing
 - Designers
 - Acrobatics
-- Actors
 - Beer
 - Smokers
 - Frisbee players
@@ -75,18 +79,22 @@
 - Chajin
 - Unicycle
 - Antitheist
-- Motorists
 - Business 
 - Social Impact
 - Fetish
 - Raw (food?)
-- DIY
 - Frutarians
 - Painters
 - Polyamory
 - Programmers
 - House sitters
-
+- Sewers
+- Teachers / Educators
+- POC (people of color) 
+- POC & Allies (or advocates) 
+- Anti-racism
+- Anti-fascism
+- Book Lovers / Readers 
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
