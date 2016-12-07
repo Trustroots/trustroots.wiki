@@ -8,16 +8,16 @@
 - Rainbow Family / Rainbow Gatherings +3
 - Anarchist +3
 - Hikers, mountain lovers, outdoorsy people +4
-- Meditation +2
+- Meditation +3
 - Seniors / Retirees +2
-- Spirituality/Personal development +2
+- Spirituality/Personal development +4
 - salsa dancers +2
 - Polyglots +2
 - Feminists +2
 - Body work/healing techniques +2
 - Contact improv +2
 - Creative Minds / creativity +2
-- Crafts/Artisans +1
+- Crafts/Artisans +2
 - Circus artists +3
 - Religions +1
 - Sailors +1
@@ -26,6 +26,8 @@
 - Freight train riders / train hoppers +1
 - Squatters +2
 - Climbers +2
+- Folk dancers
+- Folk culture
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
@@ -49,6 +51,7 @@
 - Acrobatics
 - Beer
 - Smokers
+- Animal lovers
 - Frisbee players
 - Movie makers
 - Urban Explorers 
