@@ -1,16 +1,17 @@
 - Artists +7
 - Dancers +5
-- Yoga +5
-- Jugglers +4
+- Yoga +6
 - Writers +5
-- Digital nomads +3
+- Spirituality/Personal development +5
+- Jugglers +4
 - Foodies / cooking +4
+- Hikers, mountain lovers, outdoorsy people +4
+- Digital nomads +3
 - Rainbow Family / Rainbow Gatherings +3
 - Anarchist +3
-- Hikers, mountain lovers, outdoorsy people +4
 - Meditation +3
+- Circus artists +3
 - Seniors / Retirees +2
-- Spirituality/Personal development +4
 - salsa dancers +2
 - Polyglots +2
 - Feminists +2
@@ -18,32 +19,31 @@
 - Contact improv +2
 - Creative Minds / creativity +2
 - Crafts/Artisans +2
-- Circus artists +3
+- Squatters +2
+- Climbers +2
 - Religions +1
 - Sailors +1
 - Highschool students +1
 - Spirituality(psychedelia) +1
 - Freight train riders / train hoppers +1
-- Squatters +2
-- Climbers +2
-- Folk dancers
-- Folk culture
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
 - Permaculturists +1
+- Acroyoga +1
+- DIY +1
+- Poets +1
+- Tech Geeks +1
 - Motorists +1
 - Actors +1
+- Folk dancers
+- Folk culture
 - Performers
 - Boardgame enthusiasts
 - Anime/manga/comic nerds
 - Wintersports
 - Ultralight backpacking / Minimalism
 - Slackline
-- Acroyoga +1
-- DIY +1
-- Poets +1
-- Tech Geeks +1
 - Aikido
 - Interrail
 - Signing
@@ -54,6 +54,7 @@
 - Animal lovers
 - Frisbee players
 - Movie makers
+- Budhists
 - Urban Explorers 
 - Skills swap\Resource sharing 
 - Wikipedicians
