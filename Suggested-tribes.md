@@ -1,7 +1,7 @@
 - Artists +7
 - Dancers +5
 - Yoga +6
-- Writers +5
+- Writers +6
 - Spirituality/Personal development +5
 - Jugglers +4
 - Foodies / cooking +4
@@ -40,6 +40,7 @@
 - Folk culture
 - Performers
 - Boardgame enthusiasts
+- Bloggers
 - Anime/manga/comic nerds
 - Wintersports
 - Ultralight backpacking / Minimalism
