@@ -42,7 +42,7 @@ We sent out to a bunch of people and asked them to suggest names for the new pro
 * NowMads
 * Roadfriend
 * Roadie
-* *TrustRoots* (suggested by Guaka)
+* **TrustRoots** (suggested by Guaka)
 * Trusty
 * Mondohop
 * TrustNomad
