@@ -18,14 +18,14 @@
 - Body work/healing techniques +2
 - Contact improv +2
 - Creative Minds / creativity +2
-- Crafts/Artisans +2
+- Crafts/Artisans +3
 - Squatters +2
 - Climbers +2
 - Religions +1
 - Sailors +1
 - Highschool students +1
 - Spirituality(psychedelia) +1
-- Freight train riders / train hoppers +1
+- Freight train riders / train hoppers +2
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
 - Activists +1
@@ -44,11 +44,11 @@
 - Anime/manga/comic nerds
 - Wintersports
 - Ultralight backpacking / Minimalism
-- Slackline
+- Slackline +1
 - Aikido
 - Interrail
 - Signing
-- Designers
+- Designers +1
 - Acrobatics
 - Beer
 - Smokers
@@ -75,7 +75,7 @@
 - Burners
 - YouTubers
 - hobos, tramps 
-- Esperanto
+- Esperanto +5
 - Languages
 - Skateboarders
 - [Competitive autostoppers](http://hitchwiki.org/en/competitive_autostop)
@@ -100,6 +100,8 @@
 - Anti-racism
 - Anti-fascism
 - Book Lovers / Readers 
+- Farmers
+- 
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
