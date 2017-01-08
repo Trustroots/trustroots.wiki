@@ -22,7 +22,7 @@
 - Squatters +2
 - Climbers +2
 - Religions +1
-- Sailors +1
+- Sailors +2
 - Highschool students +1
 - Spirituality(psychedelia) +1
 - Freight train riders / train hoppers +2
