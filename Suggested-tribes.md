@@ -34,7 +34,7 @@
 - DIY +1
 - Poets +1
 - Tech Geeks +1
-- Motorists +1
+- Motorists +2
 - Actors +1
 - Folk dancers
 - Folk culture
