@@ -4,6 +4,8 @@ This page is temporary while we discuss our refocused values in March 2017.
 
 We deeply believe that, given the right context, humans are fundamentally both trustworthy and trusting. We seek to create that context through the world’s largest digital trust network. We believe that through greater connectedness and deeper trust, humanity will be more peaceful, harmonious, and prosperous.
 
+## Values
+
 * Audacious and experimental
     * We are defined by boldness and urgency. Our goals are outrageously audacious and we are committed to aggressively pursuing them.
     * We believe that radical change only comes from bold experimentation and our approach embraces this ethos.
