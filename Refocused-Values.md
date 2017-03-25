@@ -4,6 +4,10 @@ This page is temporary while we discuss our refocused values in March 2017.
 
 We deeply believe that, given the right context, humans are fundamentally both trustworthy and trusting. We seek to create that context through the world’s largest digital trust network. We believe that through greater connectedness and deeper trust, humanity will be more peaceful, harmonious, and prosperous.
 
+Summarised in one sentence:
+
+> A more peaceful, harmonious and prosperous humanity through deeper trust.
+
 ## Values
 
 * Audacious and experimental
