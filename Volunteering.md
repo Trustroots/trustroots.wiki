@@ -1,4 +1,4 @@
-> # Trustroots is actively looking for a [Chief Growth Hacker](https://ideas.trustroots.org/volunteering/), more information and application process [here](https://ideas.trustroots.org/volunteering/).
+> # Trustroots is actively looking for a [Chief Growth Hacker](https://ideas.trustroots.org/volunteering/chief-growth-hacker/).
 
 [Trustroots](https://www.trustroots.org/) is a community of travellers for sharing, hosting and getting people together. If you want to help  grow this network you can find some things to do here. 
 
@@ -6,7 +6,7 @@ _Nobody can do everything, but everyone can do something._
 
 We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
 
-[Contact us](https://www.trustroots.org/contact/) if you'd like to help.
+[Contact us](https://ideas.trustroots.org/volunteering/) if you'd like to help.
 
 ## What can I do to help?
 
