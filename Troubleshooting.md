@@ -93,6 +93,13 @@ If you're running the app inside docker, remember to run these inside containers
 #### Migration script says "SyntaxError: Unexpected end of input"
 Might be caused by `migrations/.migrate` file. Try removing/renaming it.
 
+#### Some Bower error
+Try these:
+- removing `public/lib` folder
+- or running `bower prune`
+- or running `bower cache clean`
+...and running `bower install` or `bower update` again.
+
 ## Tests
 
 #### Can't run Selenium tests (test.py)
