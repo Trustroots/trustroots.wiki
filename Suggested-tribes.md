@@ -11,6 +11,7 @@
 - Anarchist +3
 - Meditation +3
 - Circus artists +3
+- Sailors +3
 - Seniors / Retirees +2
 - salsa dancers +2
 - Polyglots +2
@@ -22,7 +23,6 @@
 - Squatters +2
 - Climbers +2
 - Religions +1
-- Sailors +2
 - Highschool students +1
 - Spirituality(psychedelia) +1
 - Freight train riders / train hoppers +2
