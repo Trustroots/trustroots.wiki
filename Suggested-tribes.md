@@ -1,13 +1,13 @@
 - Artists +7
 - Dancers +5
 - Yoga +6
-- Writers +6
-- Spirituality/Personal development +5
+- Writers +7
+- Spirituality/Personal development/coaches/empowerment/inspiration +6
 - Jugglers +4
 - Foodies / cooking +4
-- Hikers, mountain lovers, outdoorsy people +4
+- Hikers/hiking, mountain lovers, outdoorsy people +5
 - Digital nomads +3
-- Rainbow Family / Rainbow Gatherings +3
+- Rainbow Family / Rainbow Gatherings +4
 - Anarchist +3
 - Meditation +3
 - Circus artists +3
@@ -28,6 +28,7 @@
 - Freight train riders / train hoppers +2
 - Entrepreneurs +1
 - Storytellers (writers, filmmakers etc) +1
+- Filmmakers/Cinema
 - Activists +1
 - Permaculturists +1
 - Acroyoga +1
@@ -36,7 +37,7 @@
 - Tech Geeks +1
 - Motorists +2
 - Actors +1
-- Folk dancers
+- Folk dancers +1
 - Folk culture
 - Performers
 - Boardgame enthusiasts
@@ -48,7 +49,8 @@
 - Aikido
 - Interrail
 - Signing
-- Designers +1
+- Designers +2
+- Freelancers
 - Acrobatics
 - Beer
 - Smokers
@@ -101,7 +103,8 @@
 - Anti-fascism
 - Book Lovers / Readers 
 - Farmers
-- 
+- Nudist/naturist
+- Huggers
 
 #### Other comments
 > I suggest putting up a tribe for people who live in rural areas, because usually people do not find us and this leads to hosts in big cities getting a lot of requests while hosts outside these cities/ in rural areas are not getting anyone and are hard to discover. And sometimes people who want to stay in their tent in my garden or people who have a mobile home need the kind of information.
