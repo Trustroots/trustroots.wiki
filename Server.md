@@ -79,11 +79,5 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 * [remote_syslog](https://github.com/papertrail/remote_syslog2) is installed and pushing logs to papertrail
   - It may or may not be started on boot #442
 
-# Piwik Analytics
-* [piwik.trustroots.org](https://piwik.trustroots.org)
-* SaaS hosted by [Pierre](https://github.com/pierreozoux/) from [Indiehosters](https://indiehosters.net/).
-* SSL cert at Trustroots Namecheap.com account ([check health](https://www.ssllabs.com/ssltest/analyze.html?d=piwik.trustroots.org)) 
-* Pierre is managing DNS for it (also at Namecheap.com).
-
 # People with rights to access the server, databases and statistics
 Kasper, Callum, Mikael.
