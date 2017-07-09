@@ -23,9 +23,8 @@ Make sure you have configuration file at `/etc/nginx/sites-available/trustroots_
 Test configuration by running `sudo nginx -t` and start/stop/restart nginx by `sudo service nginx {start|stop|restart|reload|force-reload|status|configtest|rotate|upgrade}`
 
 # SSL
-- From Namecheap.com (Mikael's account)
-- See how to configure [[SSL-Certificate]].
-- piwik.trustroots.org cert is at Trustroots Namecheap account and Piwik is hosted by [Pierre](https://github.com/pierreozoux/), so that cert doesn't need to be at our servers.
+- Old certs from Namecheap.com (currently just `www.trustroots.org` + `trustroots.org`
+- New certs with Certbot (shop/grafana/dev etc)
 - [Check health](https://www.ssllabs.com/ssltest/analyze.html?d=trustroots.org)
 
 # Backups
