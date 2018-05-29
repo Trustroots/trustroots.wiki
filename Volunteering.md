@@ -13,7 +13,7 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 
 * Tell your friends
 * Spread it on social media
-* Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots), [+Google](https://plus.google.com/+TrustrootsOrg)
+* Follow us on [Facebook](https://www.facebook.com/trustroots.org), [Twitter](https://twitter.com/trustroots), [Google+](https://plus.google.com/+TrustrootsOrg)
 * Write a blog post on your blog (and let us know so that we can share it forward!)
 * [[Photos]] you can use
 
