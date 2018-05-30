@@ -1,5 +1,7 @@
 This is a draft, mostly based on https://www.docracy.com/1/generic-nda
 
+See also https://github.com/Trustroots/community/issues/11
+
 -------------------
 
 ## Non-Disclosure Agreement
