@@ -7,11 +7,11 @@ See also https://github.com/Trustroots/community/issues/11
 ## Non-Disclosure Agreement
 THIS AGREEMENT is made on Date.
 BETWEEN
-1. Trustroots Foundation, (the Disclosing Party); and 
-2.                                    , (the Receiving Party), 
+1. Trustroots Foundation, (the Disclosing Party); and
+2. [ .............. ] (the Receiving Party), 
 collectively referred to as the Parties. 
 
-tl:dr; you will not share any confidential information about Trustroots members, by any means, with anyone else. If access to confidential information has been compromised (e.g. theft of unencrypted harddrive) you will notify us.
+**tl:dr; you will not share any confidential information about Trustroots members, by any means, with anyone else. If access to confidential information has been compromised (e.g. theft of unencrypted harddrive) you will notify us.**
 
 RECITALS
 A. The Receiving Party understands that the Disclosing Party has disclosed or may disclose information relating to Trustroots members data (names, addresses, private communication), source code (excluding the open source licensed code) and other related concepts, which to the extent previously, presently, or subsequently disclosed to the Receiving Party is hereinafter referred to as Proprietary Information of the Disclosing Party.
