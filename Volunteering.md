@@ -1,8 +1,8 @@
-[Trustroots](https://www.trustroots.org/) is a community of travellers for sharing, hosting and getting people together. If you want to help  grow this network you can find some things to do here. 
+[Trustroots](https://www.trustroots.org/) is a community of travellers for sharing, hosting and getting people together. If you want to help grow this network you can find some things to do here. 
 
 _Nobody can do everything, but everyone can do something._
 
-We still have to concentrate building more solid structure for volunteering. Ideas, experiences and help welcome!
+We still have to concentrate on building a more solid structure for volunteering. Ideas, experiences and help welcome!
 
 [Contact us](https://ideas.trustroots.org/volunteering/) if you'd like to help.
 
@@ -35,10 +35,9 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 [Easy](https://github.com/Trustroots/trustroots/labels/easy), [Texts](https://github.com/Trustroots/trustroots/labels/Texts), [Help wanted](https://github.com/Trustroots/trustroots/labels/help%20wanted).
 
 ### Other
-* You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles. We plan to integrate these resources into Trustroots later on.
+* You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles.
 * You're welcome to suggest other things.
 * If you want to directly contact a human, send an email to kasper@trustroots.org.
-
 
 
 ## Previous volunteer chats
