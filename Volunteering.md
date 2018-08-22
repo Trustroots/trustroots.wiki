@@ -8,7 +8,7 @@ We still have to concentrate on building a more solid structure for volunteering
 
 ## What can I do to help?
 
-### Support
+### Support team
 
 We have too many [[support]] requests to handle.
 
