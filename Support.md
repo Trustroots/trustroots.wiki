@@ -6,6 +6,12 @@ We have too many support requests to handle.
 
 ## Types of support requests
 
+### Broken invite link or simply a request for invite
+
+- Take fresh invite code from https://www.trustroots.org/invite
+- "Hi, please try this link  - it will work until tomorrow. Let me know if I can help you with anything else."
+
+
 ### Bug
 
 Needs triage.
