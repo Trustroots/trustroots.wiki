@@ -1,10 +1,14 @@
-We have too many support requests to handle.
+As of August 2018 we have too many support requests to reply to all of them.
 
 - We need people who can build up a team so we can reply to every support request.
 - And we need people who simply want to be part of this team.
 
+Wanna join? [Contact Kasper here](https://www.trustroots.org/profile/guaka) (or `kasper at trustroots dot org`).
+
 
 ## Types of support requests
+
+Here's an overview of various types of support requests.
 
 ### Broken invite link or simply a request for invite
 
@@ -30,3 +34,8 @@ Feature not yet implemented, needs to be done in database.
 ### Delete account
 
 "Please go to https://www.trustroots.org/profile/edit/account to remove your account."
+
+### Other?
+
+If a specific type of support requests occurs a lot, add a section here.
+
