@@ -8,6 +8,22 @@ We still have to concentrate on building a more solid structure for volunteering
 
 ## What can I do to help?
 
+### Support
+
+We have too many [[support]] requests to handle.
+
+- We need people who can build up a team so we can reply to every support request.
+- And we need people who simply want to be part of this team.
+
+### Coders
+* See [[Development]]
+* Check [issues](https://github.com/Trustroots/trustroots/issues/)
+
+#### Easy peasy issues by labels
+[Easy](https://github.com/Trustroots/trustroots/labels/easy), [Texts](https://github.com/Trustroots/trustroots/labels/Texts), [Help wanted](https://github.com/Trustroots/trustroots/labels/help%20wanted).
+
+
+
 ### Spread the word!
 Honestly, the biggest thing that helps us is helping more people find out about Trustroots!
 
@@ -27,12 +43,6 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 * The easiest way right now is to [write corrections down to the pad](https://lite5.framapad.org/p/proofreading-trustroots).
 * ...or optionally [use Github](https://guides.github.com/activities/hello-world/) and commit like a ninja. :-)
 
-### Coders
-* See [[Development]]
-* Check [issues](https://github.com/Trustroots/trustroots/issues/)
-
-#### Easy peasy issues by labels
-[Easy](https://github.com/Trustroots/trustroots/labels/easy), [Texts](https://github.com/Trustroots/trustroots/labels/Texts), [Help wanted](https://github.com/Trustroots/trustroots/labels/help%20wanted).
 
 ### Other
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles.
