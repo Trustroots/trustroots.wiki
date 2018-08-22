@@ -35,6 +35,10 @@ Feature not yet implemented, needs to be done in database.
 
 "Please go to https://www.trustroots.org/profile/edit/account to remove your account."
 
+### References to other people
+
+This happens. We need to reply to these and tell them that this is not the right channel and that we will have a feature on the website for this at some point.
+
 ### Other?
 
 If a specific type of support requests occurs a lot, add a section here.
