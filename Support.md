@@ -33,7 +33,7 @@ Feature not yet implemented, needs to be done in database.
 
 ### Delete account
 
-"Please go to https://www.trustroots.org/profile/edit/account to remove your account."
+"Please go to https://www.trustroots.org/profile/edit/account#remove to remove your account."
 
 ### References to other people
 
