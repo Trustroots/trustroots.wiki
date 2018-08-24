@@ -60,10 +60,9 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 
 
 ### Other
+* Edit this wiki on GitHub.
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles.
 * You're welcome to suggest other things.
 * If you want to directly contact a human, send an email to kasper@trustroots.org.
 
 
-## Previous volunteer chats
-* 2014-12-24 - https://piratenpad.de/9affmVJh4y
