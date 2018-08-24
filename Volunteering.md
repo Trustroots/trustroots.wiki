@@ -59,6 +59,20 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 * ...or optionally [use Github](https://guides.github.com/activities/hello-world/) and commit like a ninja. :-)
 
 
+### Trustroots Collective in Portugal in Autumn
+
+We're organizing a Collective in Portugal this Autumn.
+
+
+
+
+## Volunteer coordinator
+
+Kasper is happy to help you get started or smoothen your experience. He's also happy to hear from you if want to help but you're not sure what to do:
+- https://www.trustroots.org/profile/guaka
+- kasper at trustroots dot org
+
+
 ### Other
 * Edit this wiki on GitHub.
 * You can improve [Hitchwiki](http://hitchwiki.org), [Nomadwiki](http://nomadwiki.org), [Trashwiki](http://trashwiki.org) and [Veganwiki](http://veganwiki.info/) articles.
