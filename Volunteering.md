@@ -22,6 +22,21 @@ We have too many [[support]] requests to handle.
 #### Easy peasy issues by labels
 [Easy](https://github.com/Trustroots/trustroots/labels/easy), [Texts](https://github.com/Trustroots/trustroots/labels/Texts), [Help wanted](https://github.com/Trustroots/trustroots/labels/help%20wanted).
 
+### Design
+
+We love good looking design.
+
+### UI/UX
+
+Work out new features and improve existing flows.
+
+### Copywriting
+
+Write stuff for our blog, or for the website.
+
+### Social media
+
+Post on our twitter, facebook and other social media accounts and stay connected with people on social media.
 
 
 ### Spread the word!
