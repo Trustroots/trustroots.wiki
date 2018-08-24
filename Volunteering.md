@@ -63,6 +63,9 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 
 We're organizing a Collective in Portugal this Autumn.
 
+### Space
+
+Let us know if you have a space at your disposal that you want to provide to a Trustroots collective or hackathon.
 
 
 
