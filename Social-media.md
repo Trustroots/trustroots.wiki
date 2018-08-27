@@ -8,6 +8,10 @@ https://plus.google.com/+TrustrootsOrg
 
 https://ideas.trustroots.org/
 
-Wanna help post here, and interact with people? Check  [[Volunteering]]
+## Team
+
+- Mikael
+- Kasper
+- you? Wanna help post here, and interact with people? Check  [[Volunteering]]
 
 
