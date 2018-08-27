@@ -59,20 +59,15 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 * Report bugs [on GitHub](https://github.com/Trustroots/trustroots/issues/new) or use [contact form](https://www.trustroots.org/contact/).
 
 ### Proofreading
-* Find spelling errors and send us corrections
-* The easiest way right now is to [write corrections down to the pad](https://lite5.framapad.org/p/proofreading-trustroots).
-* ...or optionally [use Github](https://guides.github.com/activities/hello-world/) and commit like a ninja. :-)
-
+* Find spelling errors and send us corrections by [opening an issue](https://github.com/Trustroots/trustroots/issues/new).
 
 ### Trustroots Collective in Portugal in Autumn
 
-We're organizing a Collective in Portugal this Autumn.
+We're organizing a Collective in Portugal Autumn 2018.
 
 ### Space
 
 Let us know if you have a space at your disposal that you want to provide to a Trustroots collective or hackathon.
-
-
 
 ## Volunteer coordinator
 
