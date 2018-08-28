@@ -13,11 +13,16 @@ board/founders:
 founders:
 Callum left the board in 2018
 
-## developers
+## development
+
+- Mikael built most of the code.
 
 ## [[support]]
 
+- Mikael
+- Kasper
+
 ## other?
 
-should we have another team?
+which other teams or types of work do/will we have?
 
