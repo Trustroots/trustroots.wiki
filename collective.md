@@ -1,5 +1,7 @@
 tl;dr We’re organizing a Trustroots Collective this Autumn somewhere in the South of Portugal or in Andalusia.
 
+*you make us happy by editing this page*
+
 
 Announced on our blog: https://ideas.trustroots.org/2018/08/27/iberian-collective/
 
@@ -12,7 +14,8 @@ Iberian Collective
 A Collective is a time and space bound group of people choosing to work non profit on the same cause they believe in, like hospitality (exchange) or contributing in helping for any other reason.
 
 In short, we will rent a space for volunteer work on Trustroots.
-Why
+
+## Why
 
 Trustroots has been around for a while now, and the Community is growing nicely with amazing people. This is the reason Trustroots needs some more love and help energy to keep moving on. Now it’s time to accelerate things a bit.
 
@@ -21,7 +24,8 @@ Trustroots is reaching out for YOU.
 ## When
 
 We are aiming to start in October, and keep it going till at least December 2018. In other words, TR Autumn ’18 Collective.
-Where
+
+## Where
 
 We’re aiming for the South of Portugal, Algarve, or the West Andalusia region of Spain, near the frontier.
 
@@ -32,23 +36,27 @@ This a particular interesting area for few reasons, like its mild Autumn weather
 If you are coming from or going to Africa around those dates, this can also be a good place to make a stop and give the TR Community a hand (please read below) as part of your adventures.
 
 We’d like to have a place where we can volunteer on something we love, TR Community, and also have a place to share an international helping spirit.
-How
+
+## How
 
 We have some awesome people in the network now. We want to reach out and get some of these creative minds together in one space.
 
 We will be all sharing the place, work, ideas, and how we would like to contribute or how TR should grow. However,sometimes work and fun go hand & hand and we want this to be one of those.
 
 Food (Veg & Omni), shared accomodation and optional activities will be organized for volunteers willing to run the extra mile to help TR be accesible to more people.
-Goals
 
-    reach out to members
-    more/better feedback to members who communicate
-    activate 10+ volunteers
-    active 3+ active programmers
-    some features:
-        add tribe communication feature
-        more geolocation
-        better trust features
+
+## Goals
+
+*  reach out to members
+* more/better feedback to members who communicate
+* activate 10+ volunteers
+* active 3+ active programmers
+* some features:
+** release references
+**   add tribe communication feature
+**      more geolocation
+**      better trust features
 
 Wanna help? We knew you did!
 
