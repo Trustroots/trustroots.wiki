@@ -27,7 +27,7 @@ We are aiming to start in October, and keep it going till at least December 2018
 
 ## Who
 
-- Kasper, October - December, TR volunteer coordinator https://www.trustroots.org/profile/guaka https://github.com/guaka/
+- Kasper, Oct-Dec, TR volunteer coordinator (tr profile)[https://www.trustroots.org/profile/guaka] [github](https://github.com/guaka/)
 - Carlos
 - *add yourself*
 
