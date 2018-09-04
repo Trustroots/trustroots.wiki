@@ -25,6 +25,13 @@ Trustroots is reaching out for YOU.
 
 We are aiming to start in October, and keep it going till at least December 2018. In other words, TR Autumn ’18 Collective.
 
+## Who
+
+- Kasper, October - December, TR volunteer coordinator https://www.trustroots.org/profile/guaka https://github.com/guaka/
+- Carlos
+- *add yourself*
+
+
 ## Where
 
 We’re aiming for the South of Portugal, Algarve, or the West Andalusia region of Spain, near the frontier.
