@@ -1,4 +1,4 @@
-tl;dr We’re organizing a Trustroots Collective this Autumn somewhere in the South of Portugal or in Andalusia.
+tl;dr We’re organizing a Trustroots Collective in Autumn 2018 somewhere in the South of Portugal or in Andalusia.
 
 *you make us happy by editing this page*
 
