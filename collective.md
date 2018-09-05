@@ -55,17 +55,28 @@ Food (Veg & Omni), shared accomodation and optional activities will be organized
 
 ## Goals
 
-*  reach out to members
+* reach out to members
 * more/better feedback to members who communicate
 * activate 10+ volunteers
-* active 3+ active programmers
+* activate 3+ programmers
 * some features:
+** better trust features
 ** release references
-**   add tribe communication feature
-**      more geolocation
-**      better trust features
+** more geolocation
+** work out meet/meeting/events feature
+** add tribe communication feature
 
-Wanna help? We knew you did!
+### Tasks
+
+relatively simple
+- reply to zendesk support messages, many of these are simple https://trustroots.zendesk.com/inbox/
+- write better descriptions for tribes https://www.trustroots.org/tribes
+
+
+
+### Wanna help?
+
+We knew you did!
 
 Most Welcome:
 
