@@ -63,7 +63,7 @@ Honestly, the biggest thing that helps us is helping more people find out about 
 
 ### Trustroots Collective in Portugal in Autumn
 
-We're organizing a Collective in Portugal Autumn 2018.
+We're organizing a [Collective in Portugal Autom 2018.](https://github.com/Trustroots/trustroots/wiki/collective).
 
 ### Space
 
