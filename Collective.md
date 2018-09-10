@@ -89,4 +89,10 @@ Most Welcome:
     anything else, let us know
     We have not decided for any place yet, so if you can help us find a place in the South West of the Iberian Peninsula, get in contact pronto!
 
+
+## Internet connection
+
+A wifi hotspot could be usable solution, 1€/day, up to 150 Mbit/s on 4G
+http://prepaid-data-sim-card.wikia.com/wiki/Portugal
+
 Contact Kasper through Trustroots or by email.
