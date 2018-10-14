@@ -4,3 +4,10 @@
 
 - [ ] Copy useful parts from http://www.ubuntu.com/about/about-ubuntu/conduct
 - [ ] link from https://github.com/Trustroots/trustroots/blob/master/CONTRIBUTING.md etc.
+
+
+This is what we want:
+- Using welcoming and inclusive language
+- Being respectful of differing viewpoints and experiences
+- Gracefully accepting constructive criticism
+- Showing empathy towards other community members
