@@ -79,4 +79,5 @@ sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
   - It may or may not be started on boot #442
 
 # People with rights to access the server, databases and statistics
-Kasper, Callum, Mikael.
+Kasper, Mikael. Abel.
+https://github.com/orgs/Trustroots/teams/ops
