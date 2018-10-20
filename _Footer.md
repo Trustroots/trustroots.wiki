@@ -1,3 +1,5 @@
 ----------------
 
-Contact [guaka](https://www.trustroots.org/profile/guaka) if you want to edit this.
+Feel free to edit.
+
+Contact [guaka](https://www.trustroots.org/profile/guaka) to get access.
