@@ -1,1 +1,0 @@
-moved to http://nomadwiki.org/en/tric
