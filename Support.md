@@ -1,1 +1,0 @@
-moved to https://meta.trustroots.org/t/collective-support-team/22

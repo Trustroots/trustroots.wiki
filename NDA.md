@@ -1,1 +1,0 @@
-See https://github.com/Trustroots/community/issues/11 and  https://docs.google.com/document/d/1mP3cwLBZrmUbyWyvVKYOahd3srQfYuL2McthXjVQnE0/edit
